@@ -89,7 +89,7 @@ zensical.toml       Website configuration, built by scripts/build_site.py
 | Web and back end | [Go](specific/go/README.md) | [Go Style](https://google.github.io/styleguide/go/) (Google) and [Security Best Practices for Go Developers](https://go.dev/doc/security/best-practices) |
 | Web and back end | [.NET / ASP.NET Core](specific/dotnet/README.md) | [.NET Architecture Guides](https://learn.microsoft.com/en-us/dotnet/architecture/) |
 | Web and back end | [Java and Spring Boot](specific/spring-boot/README.md) | [Spring Boot reference](https://docs.spring.io/spring-boot/reference/index.html) and [Spring Security reference](https://docs.spring.io/spring-security/reference/index.html) |
-| Web and back end | [PHP and Laravel](specific/laravel/README.md) | [Laravel documentation](https://laravel.com/framework/docs) and [Deployment](https://laravel.com/framework/docs/deployment) |
+| Web and back end | [PHP and Laravel](specific/laravel/README.md) | [Laravel documentation](https://laravel.com/php/docs) and [Deployment](https://laravel.com/php/docs/deployment) |
 | Web and back end | [GraphQL](specific/graphql/README.md) | [Learn GraphQL](https://graphql.org/learn/) and [OWASP GraphQL Cheat Sheet](https://cheatsheetseries.owasp.org/cheatsheets/GraphQL_Cheat_Sheet.html) |
 | Data | [PostgreSQL](specific/postgres/README.md) | [PostgreSQL documentation](https://www.postgresql.org/docs/current/) and [Don't Do This](https://wiki.postgresql.org/wiki/Don%27t_Do_This) |
 | Data | [MongoDB](specific/mongodb/README.md) | [MongoDB Database Manual](https://www.mongodb.com/docs/manual/), [Data Modeling](https://www.mongodb.com/docs/manual/data-modeling/) and [Atlas Architecture Center](https://www.mongodb.com/docs/atlas/architecture/current/) |

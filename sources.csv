@@ -15,7 +15,7 @@ score,title,url,verified
 10,"W3C, Web Content Accessibility Guidelines (WCAG) 2.2",https://www.w3.org/TR/WCAG22/,2026-10-25
 9,"Android, Recommendations for Android architecture",https://developer.android.com/topic/architecture/recommendations,2026-10-24
 9,"Angular, Documentation",https://angular.dev/overview,2026-11-01
-9,"Apache Kafka, Documentation (4.3)",https://kafka.apache.org/43/,2026-10-25
+9,"Apache Kafka, Documentation (4.4)",https://kafka.apache.org/44/,2026-10-25
 9,"Apple, App Review Guidelines",https://developer.apple.com/app-store/review/guidelines/,2026-10-25
 9,arc42,https://arc42.org/overview,2026-10-24
 9,Architect Modern Web Applications with ASP.NET Core and Azure,https://learn.microsoft.com/en-us/dotnet/architecture/modern-web-apps-azure/,2026-10-24
@@ -48,9 +48,9 @@ score,title,url,verified
 9,"IETF, RFC 9700: Best Current Practice for OAuth 2.0 Security",https://www.rfc-editor.org/rfc/rfc9700.html,2026-10-25
 9,"Introduction to URP for advanced creators (Unity e-book, Unity 6 edition)",https://unity.com/resources/introduction-to-urp-advanced-creators-unity-6,2026-10-31
 9,"Kubernetes, Security checklist",https://kubernetes.io/docs/concepts/security/security-checklist/,2026-10-24
-9,"Laravel, Documentation",https://laravel.com/framework/docs,2026-11-01
+9,"Laravel, Documentation",https://laravel.com/php/docs,2026-11-01
 9,"Lewis and Fowler, Microservices",https://martinfowler.com/articles/microservices.html,2026-10-24
-9,MADR: Markdown Architectural Decision Records,https://adr.github.io/madr/,2026-10-24
+9,MADR: Markdown Architectural Decision Records,https://adr.github.io/madr/,2026-12-03
 9,"Microsoft, .NET Architecture Guides",https://learn.microsoft.com/en-us/dotnet/architecture/,2026-10-24
 9,"Microsoft, ASP.NET Core best practices",https://learn.microsoft.com/en-us/aspnet/core/fundamentals/best-practices,2026-10-24
 9,"Microsoft, Cloud Adoption Framework: What is an Azure landing zone?",https://learn.microsoft.com/en-us/azure/cloud-adoption-framework/ready/landing-zone/,2026-10-25
@@ -83,7 +83,7 @@ score,title,url,verified
 9,"Svelte, Best practices",https://svelte.dev/docs/svelte/best-practices,2026-10-25
 9,"Svelte, Documentation",https://svelte.dev/docs/svelte/overview,2026-10-25
 9,"SvelteKit, Documentation",https://svelte.dev/docs/kit/introduction,2026-10-25
-9,The Twelve-Factor App,https://12factor.net/,2026-10-24
+9,The Twelve-Factor App,https://12factor.net/,2026-12-03
 9,Thinking in React,https://react.dev/learn/thinking-in-react,2026-10-24
 9,"TypeScript, The TypeScript Handbook",https://www.typescriptlang.org/docs/handbook/intro.html,2026-10-25
 9,"TypeScript, TSConfig Reference",https://www.typescriptlang.org/tsconfig/,2026-10-25
@@ -111,7 +111,7 @@ score,title,url,verified
 8,"Angular, Coding style guide",https://angular.dev/style-guide,2026-11-01
 8,"Angular, Security",https://angular.dev/best-practices/security,2026-11-01
 8,"Angular, Server-side and hybrid rendering",https://angular.dev/guide/ssr,2026-11-01
-8,"Apache Kafka, Design",https://kafka.apache.org/43/design/design/,2026-10-25
+8,"Apache Kafka, Design",https://kafka.apache.org/44/design/design/,2026-10-25
 8,"Apple Developer Documentation, Managing model data in your app",https://developer.apple.com/documentation/swiftui/managing-model-data-in-your-app,2026-11-01
 8,"Apple Developer Documentation, SwiftUI",https://developer.apple.com/documentation/swiftui,2026-11-01
 8,"Apple, Human Interface Guidelines",https://developer.apple.com/design/human-interface-guidelines/,2026-11-01
@@ -131,8 +131,8 @@ score,title,url,verified
 8,Azure: microservices architecture style,https://learn.microsoft.com/en-us/azure/architecture/guide/architecture-styles/microservices,2026-10-24
 8,"C4 model, diagrams",https://c4model.com/diagrams,2026-10-24
 8,CIS Kubernetes Benchmark,https://www.cisecurity.org/benchmark/kubernetes,2026-10-24
-8,"Cloudflare, Workers Best Practices",https://developers.cloudflare.com/workers/best-practices/workers-best-practices/,2026-10-25
-8,"Cockburn, Hexagonal Architecture",https://alistair.cockburn.us/hexagonal-architecture,2026-10-24
+8,"Cloudflare, Workers Best Practices",https://developers.cloudflare.com/workers/best-practices/,2026-12-03
+8,"Cockburn, Hexagonal Architecture",https://alistair.cockburn.us/hexagonal-architecture,2026-12-03
 8,Compass sample app,https://github.com/flutter/samples/tree/main/compass_app,2026-10-24
 8,"Create a C# style guide (Unity e-book, Unity 6 edition)",https://unity.com/resources/c-sharp-style-guide-unity-6,2026-10-24
 8,DDD Starter Modelling Process,https://github.com/ddd-crew/ddd-starter-modelling-process,2026-10-24
@@ -224,7 +224,7 @@ score,title,url,verified
 8,"Kubernetes, Pod Security Standards",https://kubernetes.io/docs/concepts/security/pod-security-standards/,2026-10-24
 8,"Kubernetes, RBAC good practices",https://kubernetes.io/docs/concepts/security/rbac-good-practices/,2026-10-24
 8,"Kubernetes, Resource management for pods and containers",https://kubernetes.io/docs/concepts/configuration/manage-resources-containers/,2026-10-24
-8,"Laravel, Deployment",https://laravel.com/framework/docs/deployment,2026-11-01
+8,"Laravel, Deployment",https://laravel.com/php/docs/deployment,2026-11-01
 8,"Martin, The Clean Architecture",https://blog.cleancoder.com/uncle-bob/2012/08/13/the-clean-architecture.html,2026-10-24
 8,"MDN, HTTP caching",https://developer.mozilla.org/en-US/docs/Web/HTTP/Guides/Caching,2026-10-25
 8,"MDN, WebGL best practices",https://developer.mozilla.org/en-US/docs/Web/API/WebGL_API/WebGL_best_practices,2026-10-31
@@ -296,7 +296,7 @@ score,title,url,verified
 8,Semantic Versioning,https://semver.org/,2026-10-24
 8,"Semantic Versioning 2.0.0, Specification",https://semver.org/#semantic-versioning-specification-semver,2026-10-25
 8,"Smith, Notes on structured concurrency, or: Go statement considered harmful",https://vorpus.org/blog/notes-on-structured-concurrency-or-go-statement-considered-harmful/,2026-11-10
-8,Software Engineering at Google,https://abseil.io/resources/swe-book,2026-10-24
+8,Software Engineering at Google,https://abseil.io/resources/swe-book,2026-12-03
 8,"Software Engineering at Google, chapter 16: Version Control and Branch Management",https://abseil.io/resources/swe-book/html/ch16.html,2026-10-25
 8,"Spring Modulith, Reference documentation",https://docs.spring.io/spring-modulith/reference/,2026-11-01
 8,"Spring Security, Reference documentation",https://docs.spring.io/spring-security/reference/index.html,2026-11-01
@@ -319,14 +319,15 @@ score,title,url,verified
 8,"The Swift Programming Language, Concurrency",https://docs.swift.org/latest/documentation/the-swift-programming-language/concurrency/,2026-11-01
 8,The System Design Primer,https://github.com/donnemartin/system-design-primer,2026-10-24
 8,Threat Modeling Manifesto,https://www.threatmodelingmanifesto.org/,2026-10-24
-8,"Twelve-Factor App, III Config",https://12factor.net/config,2026-10-24
+8,"Twelve-Factor App, III Config",https://12factor.net/config,2026-12-03
 8,"TypeScript Handbook, Modules",https://www.typescriptlang.org/docs/handbook/modules/introduction.html,2026-10-25
 8,Unity Addressables package manual,https://docs.unity3d.com/Packages/com.unity.addressables@latest/,2026-10-24
 8,"Unity Manual, Assembly definitions",https://docs.unity3d.com/Manual/assembly-definition-files.html,2026-10-24
 8,"Unity Manual, Introduction to assemblies",https://docs.unity3d.com/Manual/assembly-definitions-intro.html,2026-10-24
+8,"Unity Manual, Introduction to ScriptableObject",https://docs.unity.com/en-us/engine/current/manual/scripting/get-started/fundamental-unity-types/scriptable-object/class-scriptable-object,2026-12-03
 8,"Unity Manual, Optimizing managed memory",https://docs.unity3d.com/Manual/performance-optimizing-code-managed-memory.html,2026-10-24
 8,"Unity Manual, Order of execution for event functions",https://docs.unity3d.com/Manual/execution-order.html,2026-10-24
-8,"Unity Manual, ScriptableObject",https://docs.unity3d.com/Manual/class-ScriptableObject.html,2026-10-24
+8,"Unity Manual, Save changes to ScriptableObject data",https://docs.unity.com/en-us/engine/current/manual/scripting/get-started/fundamental-unity-types/scriptable-object/save-scriptable-object-data,2026-12-03
 8,"Unity Manual, Web",https://docs.unity3d.com/Manual/webgl.html,2026-11-01
 8,Unity Test Framework course,https://docs.unity3d.com/Manual/test-framework/course/overview.html,2026-10-24
 8,"Unity Test Framework, introduction",https://docs.unity3d.com/Manual/test-framework/test-framework-introduction.html,2026-10-24
@@ -342,8 +343,8 @@ score,title,url,verified
 8,"web.dev, Mitigate cross-site scripting (XSS) with a strict Content Security Policy (CSP)",https://web.dev/articles/strict-csp,2026-10-25
 8,"web.dev, The most effective ways to improve Core Web Vitals",https://web.dev/articles/top-cwv,2026-10-25
 7,"Addressables, Release assets from memory",https://docs.unity3d.com/Packages/com.unity.addressables@4.1/manual/memory-assets.html,2026-10-24
-7,adr.github.io,https://adr.github.io/,2026-10-24
-7,Agent Skills,https://agentskills.io/specification,2026-10-24
+7,adr.github.io,https://adr.github.io/,2026-12-03
+7,Agent Skills,https://agentskills.io/specification,2026-12-03
 7,"Agones, Best practices",https://agones.dev/site/docs/guides/best-practices/,2026-11-01
 7,"Agones, Best practices: redundant clusters",https://agones.dev/site/docs/guides/best-practices/#redundant-clusters,2026-11-01
 7,"Agones, Client SDKs: lifecycle management",https://agones.dev/site/docs/guides/client-sdks/#lifecycle-management,2026-11-01
@@ -456,31 +457,31 @@ score,title,url,verified
 7,"Anthropic, Demystifying evals for AI agents",https://www.anthropic.com/research/demystifying-evals-for-ai-agents,2026-10-24
 7,"Anthropic, Effective context engineering for AI agents",https://www.anthropic.com/research/effective-context-engineering-for-ai-agents,2026-10-24
 7,"Anthropic, Writing effective tools for agents",https://www.anthropic.com/research/writing-tools-for-agents,2026-10-24
-7,"Apache Kafka, Authentication using SASL",https://kafka.apache.org/43/security/authentication-using-sasl/,2026-10-25
-7,"Apache Kafka, Authorization and ACLs",https://kafka.apache.org/43/security/authorization-and-acls/,2026-10-25
-7,"Apache Kafka, Basic Kafka Operations",https://kafka.apache.org/43/operations/basic-kafka-operations/,2026-10-25
-7,"Apache Kafka, Basic Kafka Operations: adding and removing topics",https://kafka.apache.org/43/operations/basic-kafka-operations/#adding-and-removing-topics,2026-10-25
-7,"Apache Kafka, Basic Kafka Operations: modifying topics",https://kafka.apache.org/43/operations/basic-kafka-operations/#modifying-topics,2026-10-25
-7,"Apache Kafka, Broker configs: auto.create.topics.enable",https://kafka.apache.org/43/configuration/broker-configs/#auto.create.topics.enable,2026-10-25
-7,"Apache Kafka, Broker configs: default.replication.factor",https://kafka.apache.org/43/configuration/broker-configs/#default.replication.factor,2026-10-25
-7,"Apache Kafka, Design: availability and durability guarantees",https://kafka.apache.org/43/design/design/#availability-and-durability-guarantees,2026-10-25
-7,"Apache Kafka, Design: load balancing",https://kafka.apache.org/43/design/design/#load-balancing,2026-10-25
-7,"Apache Kafka, Design: log compaction",https://kafka.apache.org/43/design/design/#log-compaction,2026-10-25
-7,"Apache Kafka, Design: message delivery semantics",https://kafka.apache.org/43/design/design/#message-delivery-semantics,2026-10-25
-7,"Apache Kafka, Design: the share consumer",https://kafka.apache.org/43/design/design/#the-share-consumer,2026-10-25
-7,"Apache Kafka, Design: using transactions",https://kafka.apache.org/43/design/design/#using-transactions,2026-10-25
-7,"Apache Kafka, Introduction",https://kafka.apache.org/43/getting-started/introduction/,2026-10-25
-7,"Apache Kafka, KafkaConsumer API (manual offset control)",https://kafka.apache.org/43/javadoc/org/apache/kafka/clients/consumer/KafkaConsumer.html,2026-10-25
-7,"Apache Kafka, KafkaConsumer API: detecting consumer failures",https://kafka.apache.org/43/javadoc/org/apache/kafka/clients/consumer/KafkaConsumer.html#failuredetection,2026-10-25
-7,"Apache Kafka, KRaft: deploying considerations",https://kafka.apache.org/43/operations/kraft/#deploying-considerations,2026-10-25
-7,"Apache Kafka, Monitoring",https://kafka.apache.org/43/operations/monitoring/,2026-10-25
-7,"Apache Kafka, Producer configs: acks",https://kafka.apache.org/43/configuration/producer-configs/#acks,2026-10-25
-7,"Apache Kafka, Producer configs: enable.idempotence",https://kafka.apache.org/43/configuration/producer-configs/#enable.idempotence,2026-10-25
-7,"Apache Kafka, Security overview",https://kafka.apache.org/43/security/security-overview/,2026-10-25
-7,"Apache Kafka, Topic configs: cleanup.policy",https://kafka.apache.org/43/configuration/topic-configs/#cleanup.policy,2026-10-25
-7,"Apache Kafka, Topic configs: min.insync.replicas",https://kafka.apache.org/43/configuration/topic-configs/#min.insync.replicas,2026-10-25
-7,"Apache Kafka, Topic configs: retention.ms",https://kafka.apache.org/43/configuration/topic-configs/#retention.ms,2026-10-25
-7,"Apache Kafka, Upgrading servers to 4.0",https://kafka.apache.org/43/getting-started/upgrade/#upgrading-servers-to-401-from-any-version-33x-through-39x,2026-10-25
+7,"Apache Kafka, Authentication using SASL",https://kafka.apache.org/44/security/authentication-using-sasl/,2026-10-25
+7,"Apache Kafka, Authorization and ACLs",https://kafka.apache.org/44/security/authorization-and-acls/,2026-10-25
+7,"Apache Kafka, Basic Kafka Operations",https://kafka.apache.org/44/operations/basic-kafka-operations/,2026-10-25
+7,"Apache Kafka, Basic Kafka Operations: adding and removing topics",https://kafka.apache.org/44/operations/basic-kafka-operations/#adding-and-removing-topics,2026-10-25
+7,"Apache Kafka, Basic Kafka Operations: modifying topics",https://kafka.apache.org/44/operations/basic-kafka-operations/#modifying-topics,2026-10-25
+7,"Apache Kafka, Broker configs: auto.create.topics.enable",https://kafka.apache.org/44/configuration/broker-configs/#auto.create.topics.enable,2026-10-25
+7,"Apache Kafka, Broker configs: default.replication.factor",https://kafka.apache.org/44/configuration/broker-configs/#default.replication.factor,2026-10-25
+7,"Apache Kafka, Design: availability and durability guarantees",https://kafka.apache.org/44/design/design/#availability-and-durability-guarantees,2026-10-25
+7,"Apache Kafka, Design: load balancing",https://kafka.apache.org/44/design/design/#load-balancing,2026-10-25
+7,"Apache Kafka, Design: log compaction",https://kafka.apache.org/44/design/design/#log-compaction,2026-10-25
+7,"Apache Kafka, Design: message delivery semantics",https://kafka.apache.org/44/design/design/#message-delivery-semantics,2026-10-25
+7,"Apache Kafka, Design: the share consumer",https://kafka.apache.org/44/design/design/#the-share-consumer,2026-10-25
+7,"Apache Kafka, Design: using transactions",https://kafka.apache.org/44/design/design/#using-transactions,2026-10-25
+7,"Apache Kafka, Introduction",https://kafka.apache.org/44/getting-started/introduction/,2026-10-25
+7,"Apache Kafka, KafkaConsumer API (manual offset control)",https://kafka.apache.org/44/javadoc/org/apache/kafka/clients/consumer/KafkaConsumer.html,2026-10-25
+7,"Apache Kafka, KafkaConsumer API: detecting consumer failures",https://kafka.apache.org/44/javadoc/org/apache/kafka/clients/consumer/KafkaConsumer.html#failuredetection,2026-10-25
+7,"Apache Kafka, KRaft: deploying considerations",https://kafka.apache.org/44/operations/kraft/#deploying-considerations,2026-10-25
+7,"Apache Kafka, Monitoring",https://kafka.apache.org/44/operations/monitoring/,2026-10-25
+7,"Apache Kafka, Producer configs: acks",https://kafka.apache.org/44/configuration/producer-configs/#acks,2026-10-25
+7,"Apache Kafka, Producer configs: enable.idempotence",https://kafka.apache.org/44/configuration/producer-configs/#enable.idempotence,2026-10-25
+7,"Apache Kafka, Security overview",https://kafka.apache.org/44/security/security-overview/,2026-10-25
+7,"Apache Kafka, Topic configs: cleanup.policy",https://kafka.apache.org/44/configuration/topic-configs/#cleanup.policy,2026-10-25
+7,"Apache Kafka, Topic configs: min.insync.replicas",https://kafka.apache.org/44/configuration/topic-configs/#min.insync.replicas,2026-10-25
+7,"Apache Kafka, Topic configs: retention.ms",https://kafka.apache.org/44/configuration/topic-configs/#retention.ms,2026-10-25
+7,"Apache Kafka, Upgrading servers to 4.0",https://kafka.apache.org/44/getting-started/upgrade/#upgrading-servers-to-401-from-any-version-33x-through-39x,2026-10-25
 7,"App Store Connect Help, Release a version update in phases",https://developer.apple.com/help/app-store-connect/update-your-app/release-a-version-update-in-phases,2026-10-25
 7,"Apple Developer Documentation, Adding a privacy manifest to your app or third-party SDK",https://developer.apple.com/documentation/bundleresources/adding-a-privacy-manifest-to-your-app-or-third-party-sdk,2026-11-01
 7,"Apple Developer Documentation, Analyzing the performance of your shipping app",https://developer.apple.com/documentation/xcode/analyzing-the-performance-of-your-shipping-app,2026-10-25
@@ -512,7 +513,7 @@ score,title,url,verified
 7,"Apple Developer Documentation, Xcode: Testing",https://developer.apple.com/documentation/xcode/testing,2026-11-01
 7,"Apple Developer, App privacy details",https://developer.apple.com/app-store/app-privacy-details/,2026-10-25
 7,"Apple Developer, Third-party SDK requirements",https://developer.apple.com/support/third-party-SDK-requirements/,2026-10-25
-7,"Apple Developer, Upcoming requirements",https://developer.apple.com/news/upcoming-requirements/,2026-10-25
+7,"Apple Developer, Upcoming requirements",https://developer.apple.com/support/upcoming-requirements/,2026-12-03
 7,"Apple Human Interface Guidelines, Accessibility",https://developer.apple.com/design/human-interface-guidelines/accessibility,2026-11-01
 7,"Apple, App Review Guidelines: 1.3 Kids Category",https://developer.apple.com/app-store/review/guidelines/#kids-category,2026-10-25
 7,"Apple, App Review Guidelines: 2.3.6 Age rating",https://developer.apple.com/app-store/review/guidelines/#2.3.6,2026-10-25
@@ -564,8 +565,8 @@ score,title,url,verified
 7,AWS Lambda best practices,https://docs.aws.amazon.com/lambda/latest/dg/best-practices.html,2026-10-24
 7,"AWS Organizations, SCPs",https://docs.aws.amazon.com/organizations/latest/userguide/orgs_manage_policies_scps.html,2026-10-24
 7,"AWS Prescriptive Guidance, ADR process",https://docs.aws.amazon.com/prescriptive-guidance/latest/architectural-decision-records/adr-process.html,2026-10-24
-7,"AWS Prescriptive Guidance, Best practices for using the Terraform AWS Provider",https://docs.aws.amazon.com/prescriptive-guidance/latest/terraform-aws-provider-best-practices/introduction.html,2026-10-25
-7,AWS Prescriptive Guidance: cloud design patterns,https://docs.aws.amazon.com/prescriptive-guidance/latest/cloud-design-patterns/introduction.html,2026-10-24
+7,"AWS Prescriptive Guidance, Best practices for using the Terraform AWS Provider",https://docs.aws.amazon.com/prescriptive-guidance/latest/terraform-aws-provider-best-practices/introduction.html,2026-12-03
+7,AWS Prescriptive Guidance: cloud design patterns,https://docs.aws.amazon.com/prescriptive-guidance/latest/cloud-design-patterns/introduction.html,2026-12-03
 7,"AWS Security Hub, Foundational Security Best Practices standard",https://docs.aws.amazon.com/securityhub/latest/userguide/fsbp-standard.html,2026-10-25
 7,AWS Security Reference Architecture,https://docs.aws.amazon.com/prescriptive-guidance/latest/security-reference-architecture/welcome.html,2026-10-24
 7,"AWS Well-Architected Framework, Architecture governance",https://docs.aws.amazon.com/wellarchitected/latest/framework/framework.html#architecture-governance,2026-11-22
@@ -604,11 +605,11 @@ score,title,url,verified
 7,"Cloudflare, Previews: resources and isolation",https://developers.cloudflare.com/workers/previews/resources/#binding-reference,2026-10-25
 7,"Cloudflare, Rollbacks",https://developers.cloudflare.com/workers/versions-and-deployments/rollbacks/,2026-10-25
 7,"Cloudflare, Secrets",https://developers.cloudflare.com/workers/configuration/secrets/,2026-10-25
-7,"Cloudflare, Workers Best Practices: Do not store request-scoped state in global scope",https://developers.cloudflare.com/workers/best-practices/workers-best-practices/#do-not-store-request-scoped-state-in-global-scope,2026-10-25
-7,"Cloudflare, Workers Best Practices: Store secrets with wrangler secret, not in source",https://developers.cloudflare.com/workers/best-practices/workers-best-practices/#store-secrets-with-wrangler-secret-not-in-source,2026-10-25
-7,"Cloudflare, Workers Best Practices: Use Hyperdrive for external database connections",https://developers.cloudflare.com/workers/best-practices/workers-best-practices/#use-hyperdrive-for-external-database-connections,2026-10-25
-7,"Cloudflare, Workers Best Practices: Use Queues and Workflows for async and background work",https://developers.cloudflare.com/workers/best-practices/workers-best-practices/#use-queues-and-workflows-for-async-and-background-work,2026-10-25
-7,"Cloudflare, Workers Best Practices: Use Workers Static Assets for new projects",https://developers.cloudflare.com/workers/best-practices/workers-best-practices/#use-workers-static-assets-for-new-projects,2026-10-25
+7,"Cloudflare, Workers Best Practices: Do not store request-scoped state in global scope",https://developers.cloudflare.com/workers/best-practices/#do-not-store-request-scoped-state-in-global-scope,2026-12-03
+7,"Cloudflare, Workers Best Practices: Store secrets with wrangler secret, not in source",https://developers.cloudflare.com/workers/best-practices/#store-secrets-with-wrangler-secret-not-in-source,2026-12-03
+7,"Cloudflare, Workers Best Practices: Use Hyperdrive for external database connections",https://developers.cloudflare.com/workers/best-practices/#use-hyperdrive-for-external-database-connections,2026-12-03
+7,"Cloudflare, Workers Best Practices: Use Queues and Workflows for async and background work",https://developers.cloudflare.com/workers/best-practices/#use-queues-and-workflows-for-async-and-background-work,2026-12-03
+7,"Cloudflare, Workers Best Practices: Use Workers Static Assets for new projects",https://developers.cloudflare.com/workers/best-practices/#use-workers-static-assets-for-new-projects,2026-12-03
 7,"Cloudflare, Workers Cache",https://developers.cloudflare.com/workers/cache/,2026-10-25
 7,"Cloudflare, Workers limits",https://developers.cloudflare.com/workers/platform/limits/,2026-10-25
 7,"Confluent, Choose and Change the Partition Count in Kafka",https://docs.confluent.io/kafka/operations-tools/partition-determination.html,2026-10-25
@@ -623,7 +624,7 @@ score,title,url,verified
 7,"Dart, customizing static analysis",https://dart.dev/tools/analysis,2026-10-25
 7,"Dehghani, How to break a Monolith into Microservices",https://martinfowler.com/articles/break-monolith-into-microservices.html,2026-10-24
 7,"Deque, axe-core rule descriptions",https://github.com/dequelabs/axe-core/blob/develop/doc/rule-descriptions.md,2026-10-25
-7,"DistriNet (KU Leuven), LINDDUN privacy threat modeling",https://linddun.org/,2026-10-26
+7,"DistriNet (KU Leuven), LINDDUN privacy threat modeling",https://linddun.org/,2026-12-03
 7,"Django, Asynchronous support: Async adapter functions",https://docs.djangoproject.com/en/stable/topics/async/#s-async-adapter-functions,2026-10-25
 7,"Django, Asynchronous support: Performance",https://docs.djangoproject.com/en/stable/topics/async/#s-performance,2026-10-25
 7,"Django, django-admin and manage.py: check --deploy",https://docs.djangoproject.com/en/stable/ref/django-admin/#cmdoption-check-deploy,2026-10-25
@@ -684,7 +685,7 @@ score,title,url,verified
 7,"Enterprise Integration Patterns, Idempotent Receiver",https://www.enterpriseintegrationpatterns.com/patterns/messaging/IdempotentReceiver.html,2026-10-26
 7,"Epic Games, Asset Management in Unreal Engine",https://dev.epicgames.com/documentation/en-us/unreal-engine/asset-management-in-unreal-engine,2026-10-25
 7,"Epic Games, Asynchronous Asset Loading in Unreal Engine",https://dev.epicgames.com/documentation/en-us/unreal-engine/asynchronous-asset-loading-in-unreal-engine,2026-10-25
-7,"Epic Games, Automation Test Framework in Unreal Engine",https://dev.epicgames.com/documentation/en-us/unreal-engine/automation-test-framework-in-unreal-engine,2026-10-25
+7,"Epic Games, Automation Test Framework in Unreal Engine",https://dev.epicgames.com/documentation/en-us/unreal-engine/automation-test-framework-in-unreal-engine,2026-12-03
 7,"Epic Games, Data Validation in Unreal Engine",https://dev.epicgames.com/documentation/en-us/unreal-engine/data-validation-in-unreal-engine,2026-10-25
 7,"Epic Games, Game Features and Modular Gameplay in Unreal Engine",https://dev.epicgames.com/documentation/en-us/unreal-engine/game-features-and-modular-gameplay-in-unreal-engine,2026-10-25
 7,"Epic Games, Game Mode and Game State in Unreal Engine",https://dev.epicgames.com/documentation/en-us/unreal-engine/game-mode-and-game-state-in-unreal-engine,2026-10-25
@@ -889,7 +890,7 @@ score,title,url,verified
 7,"GitLab Docs, Deployment safety: Ensure only one deployment job runs at a time",https://docs.gitlab.com/ci/environments/deployment_safety/#ensure-only-one-deployment-job-runs-at-a-time,2026-10-25
 7,"GitLab Docs, Deployment safety: Prevent outdated deployment jobs",https://docs.gitlab.com/ci/environments/deployment_safety/#prevent-outdated-deployment-jobs,2026-10-25
 7,"GitLab Docs, Deployment safety: Protect production secrets",https://docs.gitlab.com/ci/environments/deployment_safety/#protect-production-secrets,2026-10-25
-7,"GitLab Docs, Deprecated keywords: only / except",https://docs.gitlab.com/ci/yaml/deprecated_keywords/#only--except,2026-10-25
+7,"GitLab Docs, Deprecated keywords: only / except",https://docs.gitlab.com/ci/yaml/deprecated_keywords/#only--except,2026-12-03
 7,"GitLab Docs, Make jobs start earlier with needs",https://docs.gitlab.com/ci/yaml/needs/,2026-10-25
 7,"GitLab Docs, Merge request pipelines",https://docs.gitlab.com/ci/pipelines/merge_request_pipelines/,2026-10-25
 7,"GitLab Docs, Merge request pipelines: Run pipelines in the parent project",https://docs.gitlab.com/ci/pipelines/merge_request_pipelines/#run-pipelines-in-the-parent-project,2026-10-25
@@ -1130,31 +1131,31 @@ score,title,url,verified
 7,"Kubernetes, Images",https://kubernetes.io/docs/concepts/containers/images/,2026-10-24
 7,"Kubernetes, Network policies",https://kubernetes.io/docs/concepts/services-networking/network-policies/,2026-10-24
 7,"Kubernetes, Pod lifecycle: termination",https://kubernetes.io/docs/concepts/workloads/pods/pod-lifecycle/,2026-10-24
-7,"Laravel, Authorization",https://laravel.com/framework/docs/authorization#introduction,2026-11-01
-7,"Laravel, Blade: displaying unescaped data",https://laravel.com/framework/docs/blade#displaying-unescaped-data,2026-11-01
-7,"Laravel, Configuration: configuration caching",https://laravel.com/framework/docs/configuration#configuration-caching,2026-11-01
-7,"Laravel, Configuration: environment file security",https://laravel.com/framework/docs/configuration#environment-file-security,2026-11-01
-7,"Laravel, CSRF protection: preventing CSRF requests",https://laravel.com/framework/docs/csrf#preventing-csrf-requests,2026-11-01
-7,"Laravel, Database: database transactions",https://laravel.com/framework/docs/database#database-transactions,2026-11-01
-7,"Laravel, Deployment: debug mode",https://laravel.com/framework/docs/deployment#debug-mode,2026-11-01
-7,"Laravel, Deployment: optimization",https://laravel.com/framework/docs/deployment#optimization,2026-11-01
-7,"Laravel, Eloquent relationships: eager loading",https://laravel.com/framework/docs/eloquent-relationships#eager-loading,2026-11-01
-7,"Laravel, Eloquent relationships: preventing lazy loading",https://laravel.com/framework/docs/eloquent-relationships#preventing-lazy-loading,2026-11-01
-7,"Laravel, Eloquent: mass assignment",https://laravel.com/framework/docs/eloquent#mass-assignment,2026-11-01
-7,"Laravel, File storage: file uploads",https://laravel.com/framework/docs/filesystem#file-uploads,2026-11-01
+7,"Laravel, Authorization",https://laravel.com/php/docs/authorization#introduction,2026-11-01
+7,"Laravel, Blade: displaying unescaped data",https://laravel.com/php/docs/blade#displaying-unescaped-data,2026-11-01
+7,"Laravel, Configuration: configuration caching",https://laravel.com/php/docs/configuration#configuration-caching,2026-11-01
+7,"Laravel, Configuration: environment file security",https://laravel.com/php/docs/configuration#environment-file-security,2026-11-01
+7,"Laravel, CSRF protection: preventing CSRF requests",https://laravel.com/php/docs/csrf#preventing-csrf-requests,2026-11-01
+7,"Laravel, Database: database transactions",https://laravel.com/php/docs/database#database-transactions,2026-11-01
+7,"Laravel, Deployment: debug mode",https://laravel.com/php/docs/deployment#debug-mode,2026-11-01
+7,"Laravel, Deployment: optimization",https://laravel.com/php/docs/deployment#optimization,2026-11-01
+7,"Laravel, Eloquent relationships: eager loading",https://laravel.com/php/docs/eloquent-relationships#eager-loading,2026-11-01
+7,"Laravel, Eloquent relationships: preventing lazy loading",https://laravel.com/php/docs/eloquent-relationships#preventing-lazy-loading,2026-11-01
+7,"Laravel, Eloquent: mass assignment",https://laravel.com/php/docs/eloquent#mass-assignment,2026-11-01
+7,"Laravel, File storage: file uploads",https://laravel.com/php/docs/filesystem#file-uploads,2026-11-01
 7,"Laravel, Getting Started with Laravel (course)",https://laravel.com/learn/getting-started-with-laravel,2026-11-01
-7,"Laravel, Migrations",https://laravel.com/framework/docs/migrations#introduction,2026-11-01
-7,"Laravel, Query builder",https://laravel.com/framework/docs/queries#introduction,2026-11-01
-7,"Laravel, Query builder: raw methods",https://laravel.com/framework/docs/queries#raw-methods,2026-11-01
-7,"Laravel, Queues",https://laravel.com/framework/docs/queues#introduction,2026-11-01
-7,"Laravel, Queues: dealing with failed jobs",https://laravel.com/framework/docs/queues#dealing-with-failed-jobs,2026-11-01
-7,"Laravel, Queues: job expirations and timeouts",https://laravel.com/framework/docs/queues#job-expirations-and-timeouts,2026-11-01
-7,"Laravel, Queues: jobs and database transactions",https://laravel.com/framework/docs/queues#jobs-and-database-transactions,2026-11-01
-7,"Laravel, Release notes: support policy",https://laravel.com/framework/docs/releases#support-policy,2026-11-01
-7,"Laravel, Testing: getting started",https://laravel.com/framework/docs/testing#introduction,2026-11-01
-7,"Laravel, Upgrade guide",https://laravel.com/framework/docs/upgrade,2026-11-01
-7,"Laravel, Validation: form request validation",https://laravel.com/framework/docs/validation#form-request-validation,2026-11-01
-7,"Laravel, Validation: validating files",https://laravel.com/framework/docs/validation#validating-files,2026-11-01
+7,"Laravel, Migrations",https://laravel.com/php/docs/migrations#introduction,2026-11-01
+7,"Laravel, Query builder",https://laravel.com/php/docs/queries#introduction,2026-11-01
+7,"Laravel, Query builder: raw methods",https://laravel.com/php/docs/queries#raw-methods,2026-11-01
+7,"Laravel, Queues",https://laravel.com/php/docs/queues#introduction,2026-11-01
+7,"Laravel, Queues: dealing with failed jobs",https://laravel.com/php/docs/queues#dealing-with-failed-jobs,2026-11-01
+7,"Laravel, Queues: job expirations and timeouts",https://laravel.com/php/docs/queues#job-expirations-and-timeouts,2026-11-01
+7,"Laravel, Queues: jobs and database transactions",https://laravel.com/php/docs/queues#jobs-and-database-transactions,2026-11-01
+7,"Laravel, Release notes: support policy",https://laravel.com/php/docs/releases#support-policy,2026-11-01
+7,"Laravel, Testing: getting started",https://laravel.com/php/docs/testing#introduction,2026-11-01
+7,"Laravel, Upgrade guide",https://laravel.com/php/docs/upgrade,2026-11-01
+7,"Laravel, Validation: form request validation",https://laravel.com/php/docs/validation#form-request-validation,2026-11-01
+7,"Laravel, Validation: validating files",https://laravel.com/php/docs/validation#validating-files,2026-11-01
 7,"Mario Casciaro and Luciano Mammino, Node.js Design Patterns (4th edition)",https://nodejsdesignpatterns.com/,2026-10-25
 7,"Markus Winand, Use The Index, Luke",https://use-the-index-luke.com/,2026-10-25
 7,"Martin, The Principles of OOD",http://butunclebob.com/ArticleS.UncleBob.PrinciplesOfOod,2026-10-24
@@ -1584,7 +1585,7 @@ score,title,url,verified
 7,"Software Engineering at Google, chapter 16: Monorepos",https://abseil.io/resources/swe-book/html/ch16.html#monorepos,2026-10-25
 7,"Software Engineering at Google, chapter 16: The One-Version Rule",https://abseil.io/resources/swe-book/html/ch16.html#the_quotation_markone_versionquotation,2026-10-25
 7,"Software Engineering at Google, chapter 21: Dependency Management",https://abseil.io/resources/swe-book/html/ch21.html,2026-10-25
-7,"Software Engineering at Google, table of contents",https://abseil.io/resources/swe-book/html/toc.html,2026-10-24
+7,"Software Engineering at Google, table of contents",https://abseil.io/resources/swe-book/html/toc.html,2026-12-03
 7,"Spring Boot, Actuator endpoints: checking external state with Kubernetes probes",https://docs.spring.io/spring-boot/reference/actuator/endpoints.html#actuator.endpoints.kubernetes-probes.external-state,2026-11-01
 7,"Spring Boot, Actuator endpoints: exposing endpoints",https://docs.spring.io/spring-boot/reference/actuator/endpoints.html#actuator.endpoints.exposing,2026-11-01
 7,"Spring Boot, Actuator endpoints: Kubernetes probes",https://docs.spring.io/spring-boot/reference/actuator/endpoints.html#actuator.endpoints.kubernetes-probes,2026-11-01
@@ -1700,6 +1701,7 @@ score,title,url,verified
 7,"Supabase Docs, Storage Access Control: Access policies",https://supabase.com/docs/guides/storage/security/access-control#access-policies,2026-11-01
 7,"Supabase Docs, Storage Buckets: Access model",https://supabase.com/docs/guides/storage/buckets/fundamentals#access-model,2026-11-01
 7,"Supabase Docs, Testing Overview: Best practices",https://supabase.com/docs/guides/local-development/testing/overview#best-practices,2026-11-01
+7,"Supabase, Migrating to Supabase CLI v3",https://supabase.com/docs/guides/local-development/cli/migrating-to-v3,2026-12-03
 7,"Supabase, Production security checklist: Auth",https://supabase.com/docs/guides/security/production-checklist#auth,2026-11-10
 7,"Supabase, Production security checklist: database",https://supabase.com/docs/guides/security/production-checklist#database,2026-11-10
 7,"Svelte CLI, sv check",https://svelte.dev/docs/cli/sv-check,2026-10-25
@@ -1757,9 +1759,9 @@ score,title,url,verified
 7,three.js manual,https://threejs.org/manual/,2026-11-01
 7,"three.js manual, How to dispose of objects",https://threejs.org/manual/#how-to-dispose-of-objects,2026-11-01
 7,Trunk Based Development,https://trunkbaseddevelopment.com/,2026-10-24
-7,"Twelve-Factor App, IV Backing services",https://12factor.net/backing-services,2026-10-24
+7,"Twelve-Factor App, IV Backing services",https://12factor.net/backing-services,2026-12-03
 7,"Twelve-Factor App, IX Disposability",https://12factor.net/disposability,2026-10-26
-7,"Twelve-Factor App, VI Processes",https://12factor.net/processes,2026-10-24
+7,"Twelve-Factor App, VI Processes",https://12factor.net/processes,2026-12-03
 7,"Twelve-Factor App, XI Logs",https://12factor.net/logs,2026-10-26
 7,"TypeScript Handbook, Choosing compiler options: I'm writing a library",https://www.typescriptlang.org/docs/handbook/modules/guides/choosing-compiler-options.html#im-writing-a-library,2026-10-25
 7,"TypeScript Handbook, Choosing compiler options: I'm writing an app",https://www.typescriptlang.org/docs/handbook/modules/guides/choosing-compiler-options.html#im-writing-an-app,2026-10-25
@@ -1842,13 +1844,13 @@ score,title,url,verified
 7,"Unity, Render pipelines strategy for 2026",https://unity.com/topics/render-pipelines-strategy-for-2026,2026-10-31
 7,"Unity, ScriptableObject event channels",https://unity.com/how-to/scriptableobjects-event-channels-game-code,2026-10-24
 7,"Unity, Separate game data and logic with ScriptableObjects",https://unity.com/how-to/separate-game-data-logic-scriptable-objects,2026-10-24
-7,"Unreal Engine, Automation Test Framework: test design guidelines",https://dev.epicgames.com/documentation/en-us/unreal-engine/automation-test-framework-in-unreal-engine#test-design-guidelines,2026-11-01
+7,"Unreal Engine, Automation Test Framework: test design guidelines",https://dev.epicgames.com/documentation/en-us/unreal-engine/automation-test-framework-in-unreal-engine#test-design-guidelines,2026-12-03
 7,"Unreal Engine, Blueprint Communication Usage",https://dev.epicgames.com/documentation/en-us/unreal-engine/blueprint-communication-usage-in-unreal-engine,2026-11-01
 7,"Unreal Engine, BuildGraph",https://dev.epicgames.com/documentation/en-us/unreal-engine/buildgraph-for-unreal-engine,2026-11-01
 7,"Unreal Engine, Common Memory and CPU Performance Considerations",https://dev.epicgames.com/documentation/en-us/unreal-engine/common-memory-and-cpu-performance-considerations-in-unreal-engine,2026-11-01
 7,"Unreal Engine, Crash Reporting in Unreal Engine",https://dev.epicgames.com/documentation/en-us/unreal-engine/crash-reporting-in-unreal-engine,2026-11-01
 7,"Unreal Engine, Creating a Bundled PSO Cache",https://dev.epicgames.com/documentation/en-us/unreal-engine/manually-creating-bundled-pso-caches-in-unreal-engine,2026-10-31
-7,"Unreal Engine, Data Driven Gameplay Elements",https://dev.epicgames.com/documentation/en-us/unreal-engine/data-driven-gameplay-elements-in-unreal-engine,2026-11-01
+7,"Unreal Engine, Data Driven Gameplay Elements",https://dev.epicgames.com/documentation/en-us/unreal-engine/data-driven-gameplay-elements-in-unreal-engine,2026-12-03
 7,"Unreal Engine, Enhanced Input",https://dev.epicgames.com/documentation/en-us/unreal-engine/enhanced-input-in-unreal-engine,2026-11-01
 7,"Unreal Engine, Hardware and Software Specifications",https://dev.epicgames.com/documentation/en-us/unreal-engine/hardware-and-software-specifications-for-unreal-engine,2026-10-31
 7,"Unreal Engine, Localization Overview",https://dev.epicgames.com/documentation/en-us/unreal-engine/localization-overview-for-unreal-engine,2026-10-26
@@ -1990,13 +1992,13 @@ score,title,url,verified
 6,"Angular, When to use @Service vs @Injectable",https://angular.dev/guide/di/creating-and-using-services#when-to-use-service-vs-injectable,2026-11-01
 6,"Angular, Zoneless: using zoneless in TestBed",https://angular.dev/guide/zoneless#using-zoneless-in-testbed,2026-11-01
 6,"angular-eslint, README",https://github.com/angular-eslint/angular-eslint/blob/main/README.md,2026-11-01
-6,"Apache Kafka, Basic Kafka Operations: checking consumer position",https://kafka.apache.org/43/operations/basic-kafka-operations/#checking-consumer-position,2026-10-25
-6,"Apache Kafka, Broker configs: group.share.delivery.count.limit",https://kafka.apache.org/43/configuration/broker-configs/#group.share.delivery.count.limit,2026-10-25
-6,"Apache Kafka, Kafka Connect: error reporting",https://kafka.apache.org/43/kafka-connect/user-guide/#error-reporting-in-connect,2026-10-25
-6,"Apache Kafka, Kafka Streams configs: errors.dead.letter.queue.topic.name",https://kafka.apache.org/43/configuration/kafka-streams-configs/#errors.dead.letter.queue.topic.name,2026-10-25
-6,"Apache Kafka, KRaft: controllers",https://kafka.apache.org/43/operations/kraft/#controllers,2026-10-25
-6,"Apache Kafka, Quick Start",https://kafka.apache.org/43/getting-started/quickstart/,2026-10-25
-6,"Apache Kafka, Upgrading: notable changes in 4.2.0",https://kafka.apache.org/43/getting-started/upgrade/#notable-changes-in-420,2026-10-25
+6,"Apache Kafka, Basic Kafka Operations: checking consumer position",https://kafka.apache.org/44/operations/basic-kafka-operations/#checking-consumer-position,2026-10-25
+6,"Apache Kafka, Broker configs: group.share.delivery.count.limit",https://kafka.apache.org/44/configuration/broker-configs/#group.share.delivery.count.limit,2026-12-03
+6,"Apache Kafka, Kafka Connect: error reporting",https://kafka.apache.org/44/kafka-connect/user-guide/#error-reporting-in-connect,2026-10-25
+6,"Apache Kafka, Kafka Streams configs: errors.dead.letter.queue.topic.name",https://kafka.apache.org/44/configuration/kafka-streams-configs/#errors.dead.letter.queue.topic.name,2026-10-25
+6,"Apache Kafka, KRaft: controllers",https://kafka.apache.org/44/operations/kraft/#controllers,2026-10-25
+6,"Apache Kafka, Quick Start",https://kafka.apache.org/44/getting-started/quickstart/,2026-10-25
+6,"Apache Kafka, Upgrading: notable changes in 4.2.0",https://kafka.apache.org/44/getting-started/upgrade/#notable-changes-in-420,2026-10-25
 6,"Apicurio Registry, Content rule reference (3.3)",https://www.apicur.io/registry/docs/apicurio-registry/3.3.x/getting-started/assembly-rule-reference.html,2026-10-25
 6,"Apollo Server, Configuring CORS: Preventing CSRF",https://www.apollographql.com/docs/apollo-server/security/cors#preventing-cross-site-request-forgery-csrf,2026-10-25
 6,"Apollo, Safelisting with Persisted Queries: differences from automatic persisted queries",https://www.apollographql.com/docs/graphos/platform/security/persisted-queries#differences-from-automatic-persisted-queries,2026-10-25
@@ -2137,7 +2139,7 @@ score,title,url,verified
 6,"Epic Games, Introduction to performance profiling and configuration in Unreal Engine",https://dev.epicgames.com/documentation/en-us/unreal-engine/introduction-to-performance-profiling-and-configuration-in-unreal-engine,2026-10-25
 6,"Epic Games, Running Gauntlet Tests in Unreal Engine",https://dev.epicgames.com/documentation/en-us/unreal-engine/running-gauntlet-tests-in-unreal-engine,2026-10-25
 6,"Epic Games, Static Code Analysis in Unreal Engine",https://dev.epicgames.com/documentation/en-us/unreal-engine/static-code-analysis-in-unreal-engine,2026-10-25
-6,"Epic Games, Unreal Engine 5.7 API: FNetworkVersion::GetLocalNetworkVersion",https://dev.epicgames.com/documentation/en-us/unreal-engine/API/Runtime/Core/FNetworkVersion/GetLocalNetworkVersion?application_version=5.7,2026-11-10
+6,"Epic Games, Unreal Engine 5.7 API: FNetworkVersion::GetLocalNetworkVersion",https://dev.epicgames.com/documentation/en-us/unreal-engine/API/Runtime/Core/FNetworkVersion/GetLocalNetworkVersion?application_version=5.7,2026-12-03
 6,"Epic Games, Using Gameplay Tags in Unreal Engine",https://dev.epicgames.com/documentation/en-us/unreal-engine/using-gameplay-tags-in-unreal-engine,2026-11-10
 6,"Epic Games, Using Google Play Asset Delivery in Unreal Engine",https://dev.epicgames.com/documentation/en-us/unreal-engine/using-google-play-asset-delivery-in-unreal-engine,2026-10-25
 6,"Epic Games, Write Low-Level Tests in Unreal Engine",https://dev.epicgames.com/documentation/en-us/unreal-engine/write-low-level-tests-in-unreal-engine,2026-11-10
@@ -2380,7 +2382,7 @@ score,title,url,verified
 6,"GOV.UK, Make your website or app accessible and publish an accessibility statement: publish your statement",https://www.gov.uk/guidance/make-your-website-or-app-accessible-and-publish-an-accessibility-statement#publish-your-accessibility-statement,2026-11-01
 6,"GOV.UK, Understanding accessibility requirements for public sector bodies",https://www.gov.uk/guidance/accessibility-requirements-for-public-sector-websites-and-apps,2026-11-01
 6,GraphQL best practices,https://graphql.org/learn/best-practices/,2026-10-24
-6,"GraphQL ESLint, no-deprecated",https://the-guild.dev/graphql/eslint/rules/no-deprecated,2026-10-25
+6,"GraphQL ESLint, no-deprecated",https://the-guild.dev/graphql/eslint/rules/no-deprecated,2026-12-03
 6,"GraphQL ESLint, relay-arguments",https://the-guild.dev/graphql/eslint/rules/relay-arguments,2026-10-25
 6,"GraphQL ESLint, relay-page-info",https://the-guild.dev/graphql/eslint/rules/relay-page-info,2026-10-25
 6,"GraphQL ESLint, require-deprecation-date",https://the-guild.dev/graphql/eslint/rules/require-deprecation-date,2026-10-25
@@ -2411,7 +2413,7 @@ score,title,url,verified
 6,"Heroic Labs, Nakama user accounts: virtual wallet",https://heroiclabs.com/docs/nakama/concepts/user-accounts/#virtual-wallet,2026-11-01
 6,"Hibernate, A Short Guide to Hibernate 7: many-to-one",https://docs.hibernate.org/orm/7.4/introduction/html_single/#many-to-one,2026-11-01
 6,"Hibernate, A Short Guide to Hibernate 7: testing persistence logic",https://docs.hibernate.org/orm/7.4/introduction/html_single/#testing,2026-11-01
-6,Humble Object pattern,http://xunitpatterns.com/Humble%20Object.html,2026-10-24
+6,Humble Object pattern,http://xunitpatterns.com/Humble%20Object.html,2026-12-03
 6,Hyrum's Law,https://www.hyrumslaw.com/,2026-10-24
 6,"ICO, Storage and access technologies: what are the exceptions?",https://ico.org.uk/for-organisations/direct-marketing-and-privacy-and-electronic-communications/guidance-on-the-use-of-storage-and-access-technologies/what-are-the-exceptions/,2026-10-26
 6,"IETF, RFC 8594: The Sunset HTTP Header Field",https://www.rfc-editor.org/rfc/rfc8594.html,2026-10-25
@@ -2439,32 +2441,32 @@ score,title,url,verified
 6,"Laracasts, Laravel From Scratch (2026 Edition)",https://laracasts.com/series/laravel-from-scratch-2026,2026-11-01
 6,"Larastan, PHPStan extension for Laravel",https://github.com/larastan/larastan,2026-11-01
 6,"Larastan, Rules",https://github.com/larastan/larastan/blob/3.x/docs/rules.md,2026-11-01
-6,"Laravel, Authorization: authorizing actions via middleware",https://laravel.com/framework/docs/authorization#via-middleware,2026-11-01
-6,"Laravel, Authorization: guest users",https://laravel.com/framework/docs/authorization#guest-users,2026-11-01
-6,"Laravel, Blade: rendering JSON",https://laravel.com/framework/docs/blade#rendering-json,2026-11-01
-6,"Laravel, Configuration: encrypting environment files",https://laravel.com/framework/docs/configuration#encrypting-environment-files,2026-11-01
-6,"Laravel, CSRF protection: excluding URIs",https://laravel.com/framework/docs/csrf#csrf-excluding-uris,2026-11-01
-6,"Laravel, Database testing: model factories",https://laravel.com/framework/docs/database-testing#model-factories,2026-11-01
-6,"Laravel, Database testing: resetting the database after each test",https://laravel.com/framework/docs/database-testing#resetting-the-database-after-each-test,2026-11-01
-6,"Laravel, Database: handling deadlocks",https://laravel.com/framework/docs/database#handling-deadlocks,2026-11-01
-6,"Laravel, Database: running a select query",https://laravel.com/framework/docs/database#running-a-select-query,2026-11-01
-6,"Laravel, Database: running an unprepared statement",https://laravel.com/framework/docs/database#running-an-unprepared-statement,2026-11-01
-6,"Laravel, Deployment: Nginx",https://laravel.com/framework/docs/deployment#nginx,2026-11-01
-6,"Laravel, Deployment: reloading services",https://laravel.com/framework/docs/deployment#reloading-services,2026-11-01
-6,"Laravel, Eloquent: allowing mass assignment",https://laravel.com/framework/docs/eloquent#allowing-mass-assignment,2026-11-01
-6,"Laravel, Eloquent: mass assignment exceptions",https://laravel.com/framework/docs/eloquent#mass-assignment-exceptions,2026-11-01
-6,"Laravel, Encryption: configuration",https://laravel.com/framework/docs/encryption#configuration,2026-11-01
-6,"Laravel, Encryption: gracefully rotating encryption keys",https://laravel.com/framework/docs/encryption#gracefully-rotating-encryption-keys,2026-11-01
-6,"Laravel, File storage: other uploaded file information",https://laravel.com/framework/docs/filesystem#other-uploaded-file-information,2026-11-01
-6,"Laravel, File storage: specifying a file name",https://laravel.com/framework/docs/filesystem#specifying-a-file-name,2026-11-01
-6,"Laravel, Horizon",https://laravel.com/framework/docs/horizon,2026-11-01
-6,"Laravel, HTTP tests: making requests",https://laravel.com/framework/docs/http-tests#making-requests,2026-11-01
-6,"Laravel, Migrations: forcing migrations to run in production",https://laravel.com/framework/docs/migrations#forcing-migrations-to-run-in-production,2026-11-01
-6,"Laravel, Migrations: isolating migration execution",https://laravel.com/framework/docs/migrations#isolating-migration-execution,2026-11-01
-6,"Laravel, Pint: running Pint",https://laravel.com/framework/docs/pint#running-pint,2026-11-01
-6,"Laravel, Validation: authorizing form requests",https://laravel.com/framework/docs/validation#authorizing-form-requests,2026-11-01
-6,"Laravel, Validation: validating file types",https://laravel.com/framework/docs/validation#validating-files-file-types,2026-11-01
-6,"Laravel, Validation: working with validated input",https://laravel.com/framework/docs/validation#working-with-validated-input,2026-11-01
+6,"Laravel, Authorization: authorizing actions via middleware",https://laravel.com/php/docs/authorization#via-middleware,2026-11-01
+6,"Laravel, Authorization: guest users",https://laravel.com/php/docs/authorization#guest-users,2026-11-01
+6,"Laravel, Blade: rendering JSON",https://laravel.com/php/docs/blade#rendering-json,2026-11-01
+6,"Laravel, Configuration: encrypting environment files",https://laravel.com/php/docs/configuration#encrypting-environment-files,2026-11-01
+6,"Laravel, CSRF protection: excluding URIs",https://laravel.com/php/docs/csrf#csrf-excluding-uris,2026-11-01
+6,"Laravel, Database testing: model factories",https://laravel.com/php/docs/database-testing#model-factories,2026-11-01
+6,"Laravel, Database testing: resetting the database after each test",https://laravel.com/php/docs/database-testing#resetting-the-database-after-each-test,2026-11-01
+6,"Laravel, Database: handling deadlocks",https://laravel.com/php/docs/database#handling-deadlocks,2026-11-01
+6,"Laravel, Database: running a select query",https://laravel.com/php/docs/database#running-a-select-query,2026-11-01
+6,"Laravel, Database: running an unprepared statement",https://laravel.com/php/docs/database#running-an-unprepared-statement,2026-11-01
+6,"Laravel, Deployment: Nginx",https://laravel.com/php/docs/deployment#nginx,2026-11-01
+6,"Laravel, Deployment: reloading services",https://laravel.com/php/docs/deployment#reloading-services,2026-11-01
+6,"Laravel, Eloquent: allowing mass assignment",https://laravel.com/php/docs/eloquent#allowing-mass-assignment,2026-11-01
+6,"Laravel, Eloquent: mass assignment exceptions",https://laravel.com/php/docs/eloquent#mass-assignment-exceptions,2026-11-01
+6,"Laravel, Encryption: configuration",https://laravel.com/php/docs/encryption#configuration,2026-11-01
+6,"Laravel, Encryption: gracefully rotating encryption keys",https://laravel.com/php/docs/encryption#gracefully-rotating-encryption-keys,2026-11-01
+6,"Laravel, File storage: other uploaded file information",https://laravel.com/php/docs/filesystem#other-uploaded-file-information,2026-11-01
+6,"Laravel, File storage: specifying a file name",https://laravel.com/php/docs/filesystem#specifying-a-file-name,2026-11-01
+6,"Laravel, Horizon",https://laravel.com/php/docs/horizon,2026-11-01
+6,"Laravel, HTTP tests: making requests",https://laravel.com/php/docs/http-tests#making-requests,2026-11-01
+6,"Laravel, Migrations: forcing migrations to run in production",https://laravel.com/php/docs/migrations#forcing-migrations-to-run-in-production,2026-11-01
+6,"Laravel, Migrations: isolating migration execution",https://laravel.com/php/docs/migrations#isolating-migration-execution,2026-11-01
+6,"Laravel, Pint: running Pint",https://laravel.com/php/docs/pint#running-pint,2026-11-01
+6,"Laravel, Validation: authorizing form requests",https://laravel.com/php/docs/validation#authorizing-form-requests,2026-11-01
+6,"Laravel, Validation: validating file types",https://laravel.com/php/docs/validation#validating-files-file-types,2026-11-01
+6,"Laravel, Validation: working with validated input",https://laravel.com/php/docs/validation#working-with-validated-input,2026-11-01
 6,"Lighthouse CI, configuration and assertions",https://github.com/GoogleChrome/lighthouse-ci/blob/main/docs/configuration.md,2026-10-25
 6,"Matt Pocock, Total TypeScript Essentials",https://www.totaltypescript.com/books/total-typescript-essentials,2026-10-25
 6,"MDN, Accessibility tooling and assistive technology",https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/Accessibility/Tooling,2026-10-25
@@ -2806,7 +2808,7 @@ score,title,url,verified
 6,Testing in .NET,https://learn.microsoft.com/en-us/dotnet/core/testing/,2026-10-24
 6,"Testing Library, Async methods",https://testing-library.com/docs/dom-testing-library/api-async/,2026-10-26
 6,"TFLint, Terraform ruleset rules",https://github.com/terraform-linters/tflint-ruleset-terraform/blob/main/docs/rules/README.md,2026-10-25
-6,The Architecture of Open Source Applications,https://aosabook.org/en/,2026-10-24
+6,The Architecture of Open Source Applications,https://aosabook.org/en/,2026-12-03
 6,The Software Architect Elevator,https://architectelevator.com/book/,2026-10-24
 6,"Thoughtworks Radar, Inverse Conway Maneuver",https://www.thoughtworks.com/radar/techniques/inverse-conway-maneuver,2026-10-24
 6,"Tom Looman, Unreal Engine C++ Complete Guide",https://tomlooman.com/unreal-engine-cpp-guide/,2026-10-25
@@ -2876,7 +2878,7 @@ score,title,url,verified
 6,"Unreal Engine, Blueprint Interface",https://dev.epicgames.com/documentation/en-us/unreal-engine/blueprint-interface-in-unreal-engine,2026-11-01
 6,"Unreal Engine, Common UI Plugin for Advanced User Interfaces",https://dev.epicgames.com/documentation/en-us/unreal-engine/common-ui-plugin-for-advanced-user-interfaces-in-unreal-engine,2026-11-01
 6,"Unreal Engine, CQTest Test Framework",https://dev.epicgames.com/documentation/en-us/unreal-engine/cqtest-test-framework-for-unreal-engine,2026-11-01
-6,"Unreal Engine, Developers Folder",https://dev.epicgames.com/documentation/en-us/unreal-engine/developers-folder-in-unreal-engine,2026-11-01
+6,"Unreal Engine, Developers Folder",https://dev.epicgames.com/documentation/en-us/unreal-engine/developers-folder-in-unreal-engine,2026-12-03
 6,"Unreal Engine, Directory Structure",https://dev.epicgames.com/documentation/en-us/unreal-engine/unreal-engine-directory-structure,2026-11-01
 6,"Unreal Engine, Functional Testing",https://dev.epicgames.com/documentation/en-us/unreal-engine/functional-testing-in-unreal-engine,2026-11-01
 6,"Unreal Engine, Gameplay Timers",https://dev.epicgames.com/documentation/en-us/unreal-engine/gameplay-timers-in-unreal-engine,2026-11-01
@@ -2963,7 +2965,7 @@ score,title,url,verified
 5,"angular-eslint, template/prefer-control-flow",https://github.com/angular-eslint/angular-eslint/blob/main/packages/eslint-plugin-template/docs/rules/prefer-control-flow.md,2026-11-01
 5,Anthropic skills repository,https://github.com/anthropics/skills,2026-10-24
 5,"Anton Babenko, Terraform Best Practices",https://www.terraform-best-practices.com/,2026-10-25
-5,"Apache Kafka, CreateTopicPolicy API",https://kafka.apache.org/43/javadoc/org/apache/kafka/server/policy/CreateTopicPolicy.html,2026-10-25
+5,"Apache Kafka, CreateTopicPolicy API",https://kafka.apache.org/44/javadoc/org/apache/kafka/server/policy/CreateTopicPolicy.html,2026-10-25
 5,"API Extractor, The API report",https://api-extractor.com/pages/overview/demo_api_report/,2026-10-25
 5,"Arm Learning Paths, Analyze shader program performance with Mali Offline Compiler",https://learn.arm.com/learning-paths/mobile-graphics-and-gaming/ams/malioc/,2026-10-31
 5,"Arm, Mali Offline Compiler User Guide 8.6 (PDF)",https://documentation-service.arm.com/static/674866c827eda361ad4dc590,2026-10-31
@@ -3120,7 +3122,7 @@ score,title,url,verified
 5,"Kyverno policy, require requests and limits",https://kyverno.io/policies/best-practices-vpol/require-pod-requests-limits/require-pod-requests-limits/,2026-11-10
 5,"Larastan, Rules: JobDispatchedInTransactionUsesAfterCommitRule",https://github.com/larastan/larastan/blob/3.x/docs/rules.md#jobdispatchedintransactionusesaftercommitrule,2026-11-01
 5,"Larastan, Rules: NoEnvCallsOutsideOfConfig",https://github.com/larastan/larastan/blob/3.x/docs/rules.md#noenvcallsoutsideofconfig,2026-11-01
-5,"Laravel, Pint: presets",https://laravel.com/framework/docs/pint#presets,2026-11-01
+5,"Laravel, Pint: presets",https://laravel.com/php/docs/pint#presets,2026-11-01
 5,"Marc-André Giroux, Production Ready GraphQL",https://book.productionreadygraphql.com/,2026-10-25
 5,"MDN, Progressive enhancement (glossary)",https://developer.mozilla.org/en-US/docs/Glossary/Progressive_Enhancement,2026-10-25
 5,"Microsoft, Azure landing zone documentation (IaC accelerator)",https://azure.github.io/Azure-Landing-Zones/,2026-10-25

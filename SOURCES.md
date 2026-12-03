@@ -27,7 +27,7 @@ This file is generated from [sources.csv](sources.csv) by `python3 scripts/rank.
 | 10 | [W3C, Web Content Accessibility Guidelines (WCAG) 2.2](https://www.w3.org/TR/WCAG22/) | [general/accessibility](general/accessibility.md), [specific/web](specific/web/README.md) | 2026-10-25 |
 | 9 | [Android, Recommendations for Android architecture](https://developer.android.com/topic/architecture/recommendations) | [specific/android](specific/android/README.md) | 2026-10-24 |
 | 9 | [Angular, Documentation](https://angular.dev/overview) | [specific/angular](specific/angular/README.md) | 2026-11-01 |
-| 9 | [Apache Kafka, Documentation (4.3)](https://kafka.apache.org/43/) | [specific/kafka](specific/kafka/README.md) | 2026-10-25 |
+| 9 | [Apache Kafka, Documentation (4.4)](https://kafka.apache.org/44/) | [specific/kafka](specific/kafka/README.md) | 2026-10-25 |
 | 9 | [Apple, App Review Guidelines](https://developer.apple.com/app-store/review/guidelines/) | [specific/mobile-games](specific/mobile-games/README.md) | 2026-10-25 |
 | 9 | [arc42](https://arc42.org/overview) | [general/documentation](general/documentation.md) | 2026-10-24 |
 | 9 | [Architect Modern Web Applications with ASP.NET Core and Azure](https://learn.microsoft.com/en-us/dotnet/architecture/modern-web-apps-azure/) | [specific/dotnet](specific/dotnet/README.md) | 2026-10-24 |
@@ -60,9 +60,9 @@ This file is generated from [sources.csv](sources.csv) by `python3 scripts/rank.
 | 9 | [IETF, RFC 9700: Best Current Practice for OAuth 2.0 Security](https://www.rfc-editor.org/rfc/rfc9700.html) | [general/authentication](general/authentication.md) | 2026-10-25 |
 | 9 | [Introduction to URP for advanced creators (Unity e-book, Unity 6 edition)](https://unity.com/resources/introduction-to-urp-advanced-creators-unity-6) | [specific/unity/rendering](specific/unity/rendering.md) | 2026-10-31 |
 | 9 | [Kubernetes, Security checklist](https://kubernetes.io/docs/concepts/security/security-checklist/) | [specific/kubernetes](specific/kubernetes/README.md) | 2026-10-24 |
-| 9 | [Laravel, Documentation](https://laravel.com/framework/docs) | [specific/laravel](specific/laravel/README.md) | 2026-11-01 |
+| 9 | [Laravel, Documentation](https://laravel.com/php/docs) | [specific/laravel](specific/laravel/README.md) | 2026-11-01 |
 | 9 | [Lewis and Fowler, Microservices](https://martinfowler.com/articles/microservices.html) | [general/architecture-styles](general/architecture-styles.md) | 2026-10-24 |
-| 9 | [MADR: Markdown Architectural Decision Records](https://adr.github.io/madr/) | [general/decisions](general/decisions.md) | 2026-10-24 |
+| 9 | [MADR: Markdown Architectural Decision Records](https://adr.github.io/madr/) | [general/decisions](general/decisions.md) | 2026-12-03 |
 | 9 | [Microsoft, .NET Architecture Guides](https://learn.microsoft.com/en-us/dotnet/architecture/) | [specific/dotnet](specific/dotnet/README.md) | 2026-10-24 |
 | 9 | [Microsoft, ASP.NET Core best practices](https://learn.microsoft.com/en-us/aspnet/core/fundamentals/best-practices) | [specific/dotnet](specific/dotnet/README.md) | 2026-10-24 |
 | 9 | [Microsoft, Cloud Adoption Framework: What is an Azure landing zone?](https://learn.microsoft.com/en-us/azure/cloud-adoption-framework/ready/landing-zone/) | [specific/azure](specific/azure/README.md) | 2026-10-25 |
@@ -95,7 +95,7 @@ This file is generated from [sources.csv](sources.csv) by `python3 scripts/rank.
 | 9 | [Svelte, Best practices](https://svelte.dev/docs/svelte/best-practices) | [specific/svelte](specific/svelte/README.md) | 2026-10-25 |
 | 9 | [Svelte, Documentation](https://svelte.dev/docs/svelte/overview) | [specific/svelte](specific/svelte/README.md) | 2026-10-25 |
 | 9 | [SvelteKit, Documentation](https://svelte.dev/docs/kit/introduction) | [specific/svelte](specific/svelte/README.md) | 2026-10-25 |
-| 9 | [The Twelve-Factor App](https://12factor.net/) | [general/operations-reliability](general/operations-reliability.md) | 2026-10-24 |
+| 9 | [The Twelve-Factor App](https://12factor.net/) | [general/operations-reliability](general/operations-reliability.md) | 2026-12-03 |
 | 9 | [Thinking in React](https://react.dev/learn/thinking-in-react) | [specific/react](specific/react/README.md) | 2026-10-24 |
 | 9 | [TypeScript, The TypeScript Handbook](https://www.typescriptlang.org/docs/handbook/intro.html) | [specific/nodejs](specific/nodejs/README.md), [specific/typescript](specific/typescript/README.md) | 2026-10-25 |
 | 9 | [TypeScript, TSConfig Reference](https://www.typescriptlang.org/tsconfig/) | [specific/typescript](specific/typescript/README.md) | 2026-10-25 |
@@ -112,7 +112,7 @@ This file is generated from [sources.csv](sources.csv) by `python3 scripts/rank.
 
 ## Recommended (6–8)
 
-2845 sources.
+2847 sources.
 
 | Score | Source | Used in | Verified |
 | --- | --- | --- | --- |
@@ -130,7 +130,7 @@ This file is generated from [sources.csv](sources.csv) by `python3 scripts/rank.
 | 8 | [Angular, Coding style guide](https://angular.dev/style-guide) | [specific/angular](specific/angular/README.md) | 2026-11-01 |
 | 8 | [Angular, Security](https://angular.dev/best-practices/security) | [specific/angular](specific/angular/README.md) | 2026-11-01 |
 | 8 | [Angular, Server-side and hybrid rendering](https://angular.dev/guide/ssr) | [specific/angular](specific/angular/README.md) | 2026-11-01 |
-| 8 | [Apache Kafka, Design](https://kafka.apache.org/43/design/design/) | [specific/kafka](specific/kafka/README.md) | 2026-10-25 |
+| 8 | [Apache Kafka, Design](https://kafka.apache.org/44/design/design/) | [specific/kafka](specific/kafka/README.md) | 2026-10-25 |
 | 8 | [Apple Developer Documentation, Managing model data in your app](https://developer.apple.com/documentation/swiftui/managing-model-data-in-your-app) | [specific/ios](specific/ios/README.md) | 2026-11-01 |
 | 8 | [Apple Developer Documentation, SwiftUI](https://developer.apple.com/documentation/swiftui) | [specific/ios](specific/ios/README.md) | 2026-11-01 |
 | 8 | [Apple, Human Interface Guidelines](https://developer.apple.com/design/human-interface-guidelines/) | [specific/ios](specific/ios/README.md) | 2026-11-01 |
@@ -150,8 +150,8 @@ This file is generated from [sources.csv](sources.csv) by `python3 scripts/rank.
 | 8 | [Azure: microservices architecture style](https://learn.microsoft.com/en-us/azure/architecture/guide/architecture-styles/microservices) | [general/architecture-styles](general/architecture-styles.md) | 2026-10-24 |
 | 8 | [C4 model, diagrams](https://c4model.com/diagrams) | [general/documentation](general/documentation.md) | 2026-10-24 |
 | 8 | [CIS Kubernetes Benchmark](https://www.cisecurity.org/benchmark/kubernetes) | [specific/kubernetes](specific/kubernetes/README.md) | 2026-10-24 |
-| 8 | [Cloudflare, Workers Best Practices](https://developers.cloudflare.com/workers/best-practices/workers-best-practices/) | [specific/web-hosting](specific/web-hosting/README.md) | 2026-10-25 |
-| 8 | [Cockburn, Hexagonal Architecture](https://alistair.cockburn.us/hexagonal-architecture) | [general/architecture-styles](general/architecture-styles.md) | 2026-10-24 |
+| 8 | [Cloudflare, Workers Best Practices](https://developers.cloudflare.com/workers/best-practices/) | [specific/web-hosting](specific/web-hosting/README.md) | 2026-12-03 |
+| 8 | [Cockburn, Hexagonal Architecture](https://alistair.cockburn.us/hexagonal-architecture) | [general/architecture-styles](general/architecture-styles.md) | 2026-12-03 |
 | 8 | [Compass sample app](https://github.com/flutter/samples/tree/main/compass_app) | [specific/flutter](specific/flutter/README.md) | 2026-10-24 |
 | 8 | [Create a C# style guide (Unity e-book, Unity 6 edition)](https://unity.com/resources/c-sharp-style-guide-unity-6) | [specific/unity](specific/unity/README.md), [specific/unity/project-structure](specific/unity/project-structure.md) | 2026-10-24 |
 | 8 | [DDD Starter Modelling Process](https://github.com/ddd-crew/ddd-starter-modelling-process) | [general/domain-driven-design](general/domain-driven-design.md) | 2026-10-24 |
@@ -243,7 +243,7 @@ This file is generated from [sources.csv](sources.csv) by `python3 scripts/rank.
 | 8 | [Kubernetes, Pod Security Standards](https://kubernetes.io/docs/concepts/security/pod-security-standards/) | [specific/kubernetes](specific/kubernetes/README.md) | 2026-10-24 |
 | 8 | [Kubernetes, RBAC good practices](https://kubernetes.io/docs/concepts/security/rbac-good-practices/) | [specific/kubernetes](specific/kubernetes/README.md) | 2026-10-24 |
 | 8 | [Kubernetes, Resource management for pods and containers](https://kubernetes.io/docs/concepts/configuration/manage-resources-containers/) | [specific/kubernetes](specific/kubernetes/README.md) | 2026-10-24 |
-| 8 | [Laravel, Deployment](https://laravel.com/framework/docs/deployment) | [specific/laravel](specific/laravel/README.md) | 2026-11-01 |
+| 8 | [Laravel, Deployment](https://laravel.com/php/docs/deployment) | [specific/laravel](specific/laravel/README.md) | 2026-11-01 |
 | 8 | [Martin, The Clean Architecture](https://blog.cleancoder.com/uncle-bob/2012/08/13/the-clean-architecture.html) | [general/architecture-styles](general/architecture-styles.md) | 2026-10-24 |
 | 8 | [MDN, HTTP caching](https://developer.mozilla.org/en-US/docs/Web/HTTP/Guides/Caching) | [specific/web](specific/web/README.md) | 2026-10-25 |
 | 8 | [MDN, WebGL best practices](https://developer.mozilla.org/en-US/docs/Web/API/WebGL_API/WebGL_best_practices) | [specific/graphics](specific/graphics/README.md) | 2026-10-31 |
@@ -315,7 +315,7 @@ This file is generated from [sources.csv](sources.csv) by `python3 scripts/rank.
 | 8 | [Semantic Versioning](https://semver.org/) | [general/api-design](general/api-design.md), [general/releases](general/releases.md) | 2026-10-24 |
 | 8 | [Semantic Versioning 2.0.0, Specification](https://semver.org/#semantic-versioning-specification-semver) | [general/releases](general/releases.md) | 2026-10-25 |
 | 8 | [Smith, Notes on structured concurrency, or: Go statement considered harmful](https://vorpus.org/blog/notes-on-structured-concurrency-or-go-statement-considered-harmful/) | [general/principles](general/principles.md) | 2026-11-10 |
-| 8 | [Software Engineering at Google](https://abseil.io/resources/swe-book) | [general/reading-list](general/reading-list.md), [general/testing-delivery](general/testing-delivery.md) | 2026-10-24 |
+| 8 | [Software Engineering at Google](https://abseil.io/resources/swe-book) | [general/reading-list](general/reading-list.md), [general/testing-delivery](general/testing-delivery.md) | 2026-12-03 |
 | 8 | [Software Engineering at Google, chapter 16: Version Control and Branch Management](https://abseil.io/resources/swe-book/html/ch16.html) | [general/repositories](general/repositories.md) | 2026-10-25 |
 | 8 | [Spring Modulith, Reference documentation](https://docs.spring.io/spring-modulith/reference/) | [specific/spring-boot](specific/spring-boot/README.md) | 2026-11-01 |
 | 8 | [Spring Security, Reference documentation](https://docs.spring.io/spring-security/reference/index.html) | [specific/spring-boot](specific/spring-boot/README.md) | 2026-11-01 |
@@ -338,14 +338,15 @@ This file is generated from [sources.csv](sources.csv) by `python3 scripts/rank.
 | 8 | [The Swift Programming Language, Concurrency](https://docs.swift.org/latest/documentation/the-swift-programming-language/concurrency/) | [specific/ios](specific/ios/README.md) | 2026-11-01 |
 | 8 | [The System Design Primer](https://github.com/donnemartin/system-design-primer) | [general/reading-list](general/reading-list.md) | 2026-10-24 |
 | 8 | [Threat Modeling Manifesto](https://www.threatmodelingmanifesto.org/) | [general/security](general/security.md) | 2026-10-24 |
-| 8 | [Twelve-Factor App, III Config](https://12factor.net/config) | [general/operations-reliability](general/operations-reliability.md) | 2026-10-24 |
+| 8 | [Twelve-Factor App, III Config](https://12factor.net/config) | [general/operations-reliability](general/operations-reliability.md) | 2026-12-03 |
 | 8 | [TypeScript Handbook, Modules](https://www.typescriptlang.org/docs/handbook/modules/introduction.html) | [specific/typescript](specific/typescript/README.md) | 2026-10-25 |
 | 8 | [Unity Addressables package manual](https://docs.unity3d.com/Packages/com.unity.addressables@latest/) | [specific/unity/content-and-performance](specific/unity/content-and-performance.md) | 2026-10-24 |
 | 8 | [Unity Manual, Assembly definitions](https://docs.unity3d.com/Manual/assembly-definition-files.html) | [specific/unity/project-structure](specific/unity/project-structure.md), [specific/unity/testing](specific/unity/testing.md) | 2026-10-24 |
 | 8 | [Unity Manual, Introduction to assemblies](https://docs.unity3d.com/Manual/assembly-definitions-intro.html) | [specific/unity/project-structure](specific/unity/project-structure.md) | 2026-10-24 |
+| 8 | [Unity Manual, Introduction to ScriptableObject](https://docs.unity.com/en-us/engine/current/manual/scripting/get-started/fundamental-unity-types/scriptable-object/class-scriptable-object) | [specific/unity/code-architecture](specific/unity/code-architecture.md) | 2026-12-03 |
 | 8 | [Unity Manual, Optimizing managed memory](https://docs.unity3d.com/Manual/performance-optimizing-code-managed-memory.html) | [specific/unity/content-and-performance](specific/unity/content-and-performance.md) | 2026-10-24 |
 | 8 | [Unity Manual, Order of execution for event functions](https://docs.unity3d.com/Manual/execution-order.html) | [specific/unity/code-architecture](specific/unity/code-architecture.md) | 2026-10-24 |
-| 8 | [Unity Manual, ScriptableObject](https://docs.unity3d.com/Manual/class-ScriptableObject.html) | [specific/unity/code-architecture](specific/unity/code-architecture.md) | 2026-10-24 |
+| 8 | [Unity Manual, Save changes to ScriptableObject data](https://docs.unity.com/en-us/engine/current/manual/scripting/get-started/fundamental-unity-types/scriptable-object/save-scriptable-object-data) | [specific/unity/code-architecture](specific/unity/code-architecture.md) | 2026-12-03 |
 | 8 | [Unity Manual, Web](https://docs.unity3d.com/Manual/webgl.html) | [specific/web-games](specific/web-games/README.md) | 2026-11-01 |
 | 8 | [Unity Test Framework course](https://docs.unity3d.com/Manual/test-framework/course/overview.html) | [specific/unity/testing](specific/unity/testing.md) | 2026-10-24 |
 | 8 | [Unity Test Framework, introduction](https://docs.unity3d.com/Manual/test-framework/test-framework-introduction.html) | [specific/unity/testing](specific/unity/testing.md) | 2026-10-24 |
@@ -361,8 +362,8 @@ This file is generated from [sources.csv](sources.csv) by `python3 scripts/rank.
 | 8 | [web.dev, Mitigate cross-site scripting (XSS) with a strict Content Security Policy (CSP)](https://web.dev/articles/strict-csp) | [specific/web](specific/web/README.md) | 2026-10-25 |
 | 8 | [web.dev, The most effective ways to improve Core Web Vitals](https://web.dev/articles/top-cwv) | [specific/web](specific/web/README.md) | 2026-10-25 |
 | 7 | [Addressables, Release assets from memory](https://docs.unity3d.com/Packages/com.unity.addressables@4.1/manual/memory-assets.html) | [specific/unity/content-and-performance](specific/unity/content-and-performance.md) | 2026-10-24 |
-| 7 | [adr.github.io](https://adr.github.io/) | [general/decisions](general/decisions.md) | 2026-10-24 |
-| 7 | [Agent Skills](https://agentskills.io/specification) | [general/ai-systems](general/ai-systems.md) | 2026-10-24 |
+| 7 | [adr.github.io](https://adr.github.io/) | [general/decisions](general/decisions.md) | 2026-12-03 |
+| 7 | [Agent Skills](https://agentskills.io/specification) | [general/ai-systems](general/ai-systems.md) | 2026-12-03 |
 | 7 | [Agones, Best practices](https://agones.dev/site/docs/guides/best-practices/) | [specific/game-servers](specific/game-servers/README.md) | 2026-11-01 |
 | 7 | [Agones, Best practices: redundant clusters](https://agones.dev/site/docs/guides/best-practices/#redundant-clusters) | [specific/game-servers](specific/game-servers/README.md) | 2026-11-01 |
 | 7 | [Agones, Client SDKs: lifecycle management](https://agones.dev/site/docs/guides/client-sdks/#lifecycle-management) | [specific/game-servers](specific/game-servers/README.md) | 2026-11-01 |
@@ -475,31 +476,31 @@ This file is generated from [sources.csv](sources.csv) by `python3 scripts/rank.
 | 7 | [Anthropic, Demystifying evals for AI agents](https://www.anthropic.com/research/demystifying-evals-for-ai-agents) | [general/ai-systems](general/ai-systems.md) | 2026-10-24 |
 | 7 | [Anthropic, Effective context engineering for AI agents](https://www.anthropic.com/research/effective-context-engineering-for-ai-agents) | [general/ai-systems](general/ai-systems.md) | 2026-10-24 |
 | 7 | [Anthropic, Writing effective tools for agents](https://www.anthropic.com/research/writing-tools-for-agents) | [general/ai-systems](general/ai-systems.md) | 2026-10-24 |
-| 7 | [Apache Kafka, Authentication using SASL](https://kafka.apache.org/43/security/authentication-using-sasl/) | [specific/kafka](specific/kafka/README.md) | 2026-10-25 |
-| 7 | [Apache Kafka, Authorization and ACLs](https://kafka.apache.org/43/security/authorization-and-acls/) | [specific/kafka](specific/kafka/README.md) | 2026-10-25 |
-| 7 | [Apache Kafka, Basic Kafka Operations](https://kafka.apache.org/43/operations/basic-kafka-operations/) | [specific/kafka](specific/kafka/README.md) | 2026-10-25 |
-| 7 | [Apache Kafka, Basic Kafka Operations: adding and removing topics](https://kafka.apache.org/43/operations/basic-kafka-operations/#adding-and-removing-topics) | [specific/kafka](specific/kafka/README.md) | 2026-10-25 |
-| 7 | [Apache Kafka, Basic Kafka Operations: modifying topics](https://kafka.apache.org/43/operations/basic-kafka-operations/#modifying-topics) | [specific/kafka](specific/kafka/README.md) | 2026-10-25 |
-| 7 | [Apache Kafka, Broker configs: auto.create.topics.enable](https://kafka.apache.org/43/configuration/broker-configs/#auto.create.topics.enable) | [specific/kafka](specific/kafka/README.md) | 2026-10-25 |
-| 7 | [Apache Kafka, Broker configs: default.replication.factor](https://kafka.apache.org/43/configuration/broker-configs/#default.replication.factor) | [specific/kafka](specific/kafka/README.md) | 2026-10-25 |
-| 7 | [Apache Kafka, Design: availability and durability guarantees](https://kafka.apache.org/43/design/design/#availability-and-durability-guarantees) | [specific/kafka](specific/kafka/README.md) | 2026-10-25 |
-| 7 | [Apache Kafka, Design: load balancing](https://kafka.apache.org/43/design/design/#load-balancing) | [specific/kafka](specific/kafka/README.md) | 2026-10-25 |
-| 7 | [Apache Kafka, Design: log compaction](https://kafka.apache.org/43/design/design/#log-compaction) | [specific/kafka](specific/kafka/README.md) | 2026-10-25 |
-| 7 | [Apache Kafka, Design: message delivery semantics](https://kafka.apache.org/43/design/design/#message-delivery-semantics) | [specific/kafka](specific/kafka/README.md) | 2026-10-25 |
-| 7 | [Apache Kafka, Design: the share consumer](https://kafka.apache.org/43/design/design/#the-share-consumer) | [specific/kafka](specific/kafka/README.md) | 2026-10-25 |
-| 7 | [Apache Kafka, Design: using transactions](https://kafka.apache.org/43/design/design/#using-transactions) | [specific/kafka](specific/kafka/README.md) | 2026-10-25 |
-| 7 | [Apache Kafka, Introduction](https://kafka.apache.org/43/getting-started/introduction/) | [specific/kafka](specific/kafka/README.md) | 2026-10-25 |
-| 7 | [Apache Kafka, KafkaConsumer API (manual offset control)](https://kafka.apache.org/43/javadoc/org/apache/kafka/clients/consumer/KafkaConsumer.html) | [specific/kafka](specific/kafka/README.md) | 2026-10-25 |
-| 7 | [Apache Kafka, KafkaConsumer API: detecting consumer failures](https://kafka.apache.org/43/javadoc/org/apache/kafka/clients/consumer/KafkaConsumer.html#failuredetection) | [specific/kafka](specific/kafka/README.md) | 2026-10-25 |
-| 7 | [Apache Kafka, KRaft: deploying considerations](https://kafka.apache.org/43/operations/kraft/#deploying-considerations) | [specific/kafka](specific/kafka/README.md) | 2026-10-25 |
-| 7 | [Apache Kafka, Monitoring](https://kafka.apache.org/43/operations/monitoring/) | [specific/kafka](specific/kafka/README.md) | 2026-10-25 |
-| 7 | [Apache Kafka, Producer configs: acks](https://kafka.apache.org/43/configuration/producer-configs/#acks) | [specific/kafka](specific/kafka/README.md) | 2026-10-25 |
-| 7 | [Apache Kafka, Producer configs: enable.idempotence](https://kafka.apache.org/43/configuration/producer-configs/#enable.idempotence) | [specific/kafka](specific/kafka/README.md) | 2026-10-25 |
-| 7 | [Apache Kafka, Security overview](https://kafka.apache.org/43/security/security-overview/) | [specific/kafka](specific/kafka/README.md) | 2026-10-25 |
-| 7 | [Apache Kafka, Topic configs: cleanup.policy](https://kafka.apache.org/43/configuration/topic-configs/#cleanup.policy) | [specific/kafka](specific/kafka/README.md) | 2026-10-25 |
-| 7 | [Apache Kafka, Topic configs: min.insync.replicas](https://kafka.apache.org/43/configuration/topic-configs/#min.insync.replicas) | [specific/kafka](specific/kafka/README.md) | 2026-10-25 |
-| 7 | [Apache Kafka, Topic configs: retention.ms](https://kafka.apache.org/43/configuration/topic-configs/#retention.ms) | [specific/kafka](specific/kafka/README.md) | 2026-10-25 |
-| 7 | [Apache Kafka, Upgrading servers to 4.0](https://kafka.apache.org/43/getting-started/upgrade/#upgrading-servers-to-401-from-any-version-33x-through-39x) | [specific/kafka](specific/kafka/README.md) | 2026-10-25 |
+| 7 | [Apache Kafka, Authentication using SASL](https://kafka.apache.org/44/security/authentication-using-sasl/) | [specific/kafka](specific/kafka/README.md) | 2026-10-25 |
+| 7 | [Apache Kafka, Authorization and ACLs](https://kafka.apache.org/44/security/authorization-and-acls/) | [specific/kafka](specific/kafka/README.md) | 2026-10-25 |
+| 7 | [Apache Kafka, Basic Kafka Operations](https://kafka.apache.org/44/operations/basic-kafka-operations/) | [specific/kafka](specific/kafka/README.md) | 2026-10-25 |
+| 7 | [Apache Kafka, Basic Kafka Operations: adding and removing topics](https://kafka.apache.org/44/operations/basic-kafka-operations/#adding-and-removing-topics) | [specific/kafka](specific/kafka/README.md) | 2026-10-25 |
+| 7 | [Apache Kafka, Basic Kafka Operations: modifying topics](https://kafka.apache.org/44/operations/basic-kafka-operations/#modifying-topics) | [specific/kafka](specific/kafka/README.md) | 2026-10-25 |
+| 7 | [Apache Kafka, Broker configs: auto.create.topics.enable](https://kafka.apache.org/44/configuration/broker-configs/#auto.create.topics.enable) | [specific/kafka](specific/kafka/README.md) | 2026-10-25 |
+| 7 | [Apache Kafka, Broker configs: default.replication.factor](https://kafka.apache.org/44/configuration/broker-configs/#default.replication.factor) | [specific/kafka](specific/kafka/README.md) | 2026-10-25 |
+| 7 | [Apache Kafka, Design: availability and durability guarantees](https://kafka.apache.org/44/design/design/#availability-and-durability-guarantees) | [specific/kafka](specific/kafka/README.md) | 2026-10-25 |
+| 7 | [Apache Kafka, Design: load balancing](https://kafka.apache.org/44/design/design/#load-balancing) | [specific/kafka](specific/kafka/README.md) | 2026-10-25 |
+| 7 | [Apache Kafka, Design: log compaction](https://kafka.apache.org/44/design/design/#log-compaction) | [specific/kafka](specific/kafka/README.md) | 2026-10-25 |
+| 7 | [Apache Kafka, Design: message delivery semantics](https://kafka.apache.org/44/design/design/#message-delivery-semantics) | [specific/kafka](specific/kafka/README.md) | 2026-10-25 |
+| 7 | [Apache Kafka, Design: the share consumer](https://kafka.apache.org/44/design/design/#the-share-consumer) | [specific/kafka](specific/kafka/README.md) | 2026-10-25 |
+| 7 | [Apache Kafka, Design: using transactions](https://kafka.apache.org/44/design/design/#using-transactions) | [specific/kafka](specific/kafka/README.md) | 2026-10-25 |
+| 7 | [Apache Kafka, Introduction](https://kafka.apache.org/44/getting-started/introduction/) | [specific/kafka](specific/kafka/README.md) | 2026-10-25 |
+| 7 | [Apache Kafka, KafkaConsumer API (manual offset control)](https://kafka.apache.org/44/javadoc/org/apache/kafka/clients/consumer/KafkaConsumer.html) | [specific/kafka](specific/kafka/README.md) | 2026-10-25 |
+| 7 | [Apache Kafka, KafkaConsumer API: detecting consumer failures](https://kafka.apache.org/44/javadoc/org/apache/kafka/clients/consumer/KafkaConsumer.html#failuredetection) | [specific/kafka](specific/kafka/README.md) | 2026-10-25 |
+| 7 | [Apache Kafka, KRaft: deploying considerations](https://kafka.apache.org/44/operations/kraft/#deploying-considerations) | [specific/kafka](specific/kafka/README.md) | 2026-10-25 |
+| 7 | [Apache Kafka, Monitoring](https://kafka.apache.org/44/operations/monitoring/) | [specific/kafka](specific/kafka/README.md) | 2026-10-25 |
+| 7 | [Apache Kafka, Producer configs: acks](https://kafka.apache.org/44/configuration/producer-configs/#acks) | [specific/kafka](specific/kafka/README.md) | 2026-10-25 |
+| 7 | [Apache Kafka, Producer configs: enable.idempotence](https://kafka.apache.org/44/configuration/producer-configs/#enable.idempotence) | [specific/kafka](specific/kafka/README.md) | 2026-10-25 |
+| 7 | [Apache Kafka, Security overview](https://kafka.apache.org/44/security/security-overview/) | [specific/kafka](specific/kafka/README.md) | 2026-10-25 |
+| 7 | [Apache Kafka, Topic configs: cleanup.policy](https://kafka.apache.org/44/configuration/topic-configs/#cleanup.policy) | [specific/kafka](specific/kafka/README.md) | 2026-10-25 |
+| 7 | [Apache Kafka, Topic configs: min.insync.replicas](https://kafka.apache.org/44/configuration/topic-configs/#min.insync.replicas) | [specific/kafka](specific/kafka/README.md) | 2026-10-25 |
+| 7 | [Apache Kafka, Topic configs: retention.ms](https://kafka.apache.org/44/configuration/topic-configs/#retention.ms) | [specific/kafka](specific/kafka/README.md) | 2026-10-25 |
+| 7 | [Apache Kafka, Upgrading servers to 4.0](https://kafka.apache.org/44/getting-started/upgrade/#upgrading-servers-to-401-from-any-version-33x-through-39x) | [specific/kafka](specific/kafka/README.md) | 2026-10-25 |
 | 7 | [App Store Connect Help, Release a version update in phases](https://developer.apple.com/help/app-store-connect/update-your-app/release-a-version-update-in-phases) | [specific/mobile-games](specific/mobile-games/README.md) | 2026-10-25 |
 | 7 | [Apple Developer Documentation, Adding a privacy manifest to your app or third-party SDK](https://developer.apple.com/documentation/bundleresources/adding-a-privacy-manifest-to-your-app-or-third-party-sdk) | [specific/ios](specific/ios/README.md) | 2026-11-01 |
 | 7 | [Apple Developer Documentation, Analyzing the performance of your shipping app](https://developer.apple.com/documentation/xcode/analyzing-the-performance-of-your-shipping-app) | [specific/mobile-games](specific/mobile-games/README.md) | 2026-10-25 |
@@ -531,7 +532,7 @@ This file is generated from [sources.csv](sources.csv) by `python3 scripts/rank.
 | 7 | [Apple Developer Documentation, Xcode: Testing](https://developer.apple.com/documentation/xcode/testing) | [specific/ios](specific/ios/README.md) | 2026-11-01 |
 | 7 | [Apple Developer, App privacy details](https://developer.apple.com/app-store/app-privacy-details/) | [specific/mobile-games](specific/mobile-games/README.md) | 2026-10-25 |
 | 7 | [Apple Developer, Third-party SDK requirements](https://developer.apple.com/support/third-party-SDK-requirements/) | [specific/ios](specific/ios/README.md), [specific/mobile-games](specific/mobile-games/README.md) | 2026-10-25 |
-| 7 | [Apple Developer, Upcoming requirements](https://developer.apple.com/news/upcoming-requirements/) | [specific/mobile-games](specific/mobile-games/README.md) | 2026-10-25 |
+| 7 | [Apple Developer, Upcoming requirements](https://developer.apple.com/support/upcoming-requirements/) | [specific/mobile-games](specific/mobile-games/README.md) | 2026-12-03 |
 | 7 | [Apple Human Interface Guidelines, Accessibility](https://developer.apple.com/design/human-interface-guidelines/accessibility) | [specific/ios](specific/ios/README.md) | 2026-11-01 |
 | 7 | [Apple, App Review Guidelines: 1.3 Kids Category](https://developer.apple.com/app-store/review/guidelines/#kids-category) | [specific/mobile-games](specific/mobile-games/README.md) | 2026-10-25 |
 | 7 | [Apple, App Review Guidelines: 2.3.6 Age rating](https://developer.apple.com/app-store/review/guidelines/#2.3.6) | [specific/mobile-games](specific/mobile-games/README.md) | 2026-10-25 |
@@ -583,8 +584,8 @@ This file is generated from [sources.csv](sources.csv) by `python3 scripts/rank.
 | 7 | [AWS Lambda best practices](https://docs.aws.amazon.com/lambda/latest/dg/best-practices.html) | [specific/aws](specific/aws/README.md) | 2026-10-24 |
 | 7 | [AWS Organizations, SCPs](https://docs.aws.amazon.com/organizations/latest/userguide/orgs_manage_policies_scps.html) | [specific/aws](specific/aws/README.md) | 2026-10-24 |
 | 7 | [AWS Prescriptive Guidance, ADR process](https://docs.aws.amazon.com/prescriptive-guidance/latest/architectural-decision-records/adr-process.html) | [general/decisions](general/decisions.md) | 2026-10-24 |
-| 7 | [AWS Prescriptive Guidance, Best practices for using the Terraform AWS Provider](https://docs.aws.amazon.com/prescriptive-guidance/latest/terraform-aws-provider-best-practices/introduction.html) | [specific/terraform](specific/terraform/README.md) | 2026-10-25 |
-| 7 | [AWS Prescriptive Guidance: cloud design patterns](https://docs.aws.amazon.com/prescriptive-guidance/latest/cloud-design-patterns/introduction.html) | [specific/aws](specific/aws/README.md) | 2026-10-24 |
+| 7 | [AWS Prescriptive Guidance, Best practices for using the Terraform AWS Provider](https://docs.aws.amazon.com/prescriptive-guidance/latest/terraform-aws-provider-best-practices/introduction.html) | [specific/terraform](specific/terraform/README.md) | 2026-12-03 |
+| 7 | [AWS Prescriptive Guidance: cloud design patterns](https://docs.aws.amazon.com/prescriptive-guidance/latest/cloud-design-patterns/introduction.html) | [specific/aws](specific/aws/README.md) | 2026-12-03 |
 | 7 | [AWS Security Hub, Foundational Security Best Practices standard](https://docs.aws.amazon.com/securityhub/latest/userguide/fsbp-standard.html) | [specific/aws](specific/aws/README.md) | 2026-10-25 |
 | 7 | [AWS Security Reference Architecture](https://docs.aws.amazon.com/prescriptive-guidance/latest/security-reference-architecture/welcome.html) | [specific/aws](specific/aws/README.md) | 2026-10-24 |
 | 7 | [AWS Well-Architected Framework, Architecture governance](https://docs.aws.amazon.com/wellarchitected/latest/framework/framework.html#architecture-governance) | [specific/aws](specific/aws/README.md) | 2026-11-22 |
@@ -623,11 +624,11 @@ This file is generated from [sources.csv](sources.csv) by `python3 scripts/rank.
 | 7 | [Cloudflare, Previews: resources and isolation](https://developers.cloudflare.com/workers/previews/resources/#binding-reference) | [specific/web-hosting](specific/web-hosting/README.md) | 2026-10-25 |
 | 7 | [Cloudflare, Rollbacks](https://developers.cloudflare.com/workers/versions-and-deployments/rollbacks/) | [specific/web-hosting](specific/web-hosting/README.md) | 2026-10-25 |
 | 7 | [Cloudflare, Secrets](https://developers.cloudflare.com/workers/configuration/secrets/) | [specific/web-hosting](specific/web-hosting/README.md) | 2026-10-25 |
-| 7 | [Cloudflare, Workers Best Practices: Do not store request-scoped state in global scope](https://developers.cloudflare.com/workers/best-practices/workers-best-practices/#do-not-store-request-scoped-state-in-global-scope) | [specific/web-hosting](specific/web-hosting/README.md) | 2026-10-25 |
-| 7 | [Cloudflare, Workers Best Practices: Store secrets with wrangler secret, not in source](https://developers.cloudflare.com/workers/best-practices/workers-best-practices/#store-secrets-with-wrangler-secret-not-in-source) | [specific/web-hosting](specific/web-hosting/README.md) | 2026-10-25 |
-| 7 | [Cloudflare, Workers Best Practices: Use Hyperdrive for external database connections](https://developers.cloudflare.com/workers/best-practices/workers-best-practices/#use-hyperdrive-for-external-database-connections) | [specific/web-hosting](specific/web-hosting/README.md) | 2026-10-25 |
-| 7 | [Cloudflare, Workers Best Practices: Use Queues and Workflows for async and background work](https://developers.cloudflare.com/workers/best-practices/workers-best-practices/#use-queues-and-workflows-for-async-and-background-work) | [specific/web-hosting](specific/web-hosting/README.md) | 2026-10-25 |
-| 7 | [Cloudflare, Workers Best Practices: Use Workers Static Assets for new projects](https://developers.cloudflare.com/workers/best-practices/workers-best-practices/#use-workers-static-assets-for-new-projects) | [specific/web-hosting](specific/web-hosting/README.md) | 2026-10-25 |
+| 7 | [Cloudflare, Workers Best Practices: Do not store request-scoped state in global scope](https://developers.cloudflare.com/workers/best-practices/#do-not-store-request-scoped-state-in-global-scope) | [specific/web-hosting](specific/web-hosting/README.md) | 2026-12-03 |
+| 7 | [Cloudflare, Workers Best Practices: Store secrets with wrangler secret, not in source](https://developers.cloudflare.com/workers/best-practices/#store-secrets-with-wrangler-secret-not-in-source) | [specific/web-hosting](specific/web-hosting/README.md) | 2026-12-03 |
+| 7 | [Cloudflare, Workers Best Practices: Use Hyperdrive for external database connections](https://developers.cloudflare.com/workers/best-practices/#use-hyperdrive-for-external-database-connections) | [specific/web-hosting](specific/web-hosting/README.md) | 2026-12-03 |
+| 7 | [Cloudflare, Workers Best Practices: Use Queues and Workflows for async and background work](https://developers.cloudflare.com/workers/best-practices/#use-queues-and-workflows-for-async-and-background-work) | [specific/web-hosting](specific/web-hosting/README.md) | 2026-12-03 |
+| 7 | [Cloudflare, Workers Best Practices: Use Workers Static Assets for new projects](https://developers.cloudflare.com/workers/best-practices/#use-workers-static-assets-for-new-projects) | [specific/web-hosting](specific/web-hosting/README.md) | 2026-12-03 |
 | 7 | [Cloudflare, Workers Cache](https://developers.cloudflare.com/workers/cache/) | [specific/web-hosting](specific/web-hosting/README.md) | 2026-10-25 |
 | 7 | [Cloudflare, Workers limits](https://developers.cloudflare.com/workers/platform/limits/) | [specific/web-hosting](specific/web-hosting/README.md) | 2026-10-25 |
 | 7 | [Confluent, Choose and Change the Partition Count in Kafka](https://docs.confluent.io/kafka/operations-tools/partition-determination.html) | [specific/kafka](specific/kafka/README.md) | 2026-10-25 |
@@ -642,7 +643,7 @@ This file is generated from [sources.csv](sources.csv) by `python3 scripts/rank.
 | 7 | [Dart, customizing static analysis](https://dart.dev/tools/analysis) | [specific/flutter](specific/flutter/README.md) | 2026-10-25 |
 | 7 | [Dehghani, How to break a Monolith into Microservices](https://martinfowler.com/articles/break-monolith-into-microservices.html) | [general/architecture-styles](general/architecture-styles.md) | 2026-10-24 |
 | 7 | [Deque, axe-core rule descriptions](https://github.com/dequelabs/axe-core/blob/develop/doc/rule-descriptions.md) | [specific/web](specific/web/README.md) | 2026-10-25 |
-| 7 | [DistriNet (KU Leuven), LINDDUN privacy threat modeling](https://linddun.org/) | [general/privacy](general/privacy.md) | 2026-10-26 |
+| 7 | [DistriNet (KU Leuven), LINDDUN privacy threat modeling](https://linddun.org/) | [general/privacy](general/privacy.md) | 2026-12-03 |
 | 7 | [Django, Asynchronous support: Async adapter functions](https://docs.djangoproject.com/en/stable/topics/async/#s-async-adapter-functions) | [specific/python](specific/python/README.md) | 2026-10-25 |
 | 7 | [Django, Asynchronous support: Performance](https://docs.djangoproject.com/en/stable/topics/async/#s-performance) | [specific/python](specific/python/README.md) | 2026-10-25 |
 | 7 | [Django, django-admin and manage.py: check --deploy](https://docs.djangoproject.com/en/stable/ref/django-admin/#cmdoption-check-deploy) | [specific/python](specific/python/README.md) | 2026-10-25 |
@@ -703,7 +704,7 @@ This file is generated from [sources.csv](sources.csv) by `python3 scripts/rank.
 | 7 | [Enterprise Integration Patterns, Idempotent Receiver](https://www.enterpriseintegrationpatterns.com/patterns/messaging/IdempotentReceiver.html) | [general/data](general/data.md) | 2026-10-26 |
 | 7 | [Epic Games, Asset Management in Unreal Engine](https://dev.epicgames.com/documentation/en-us/unreal-engine/asset-management-in-unreal-engine) | [specific/unreal/code-architecture](specific/unreal/code-architecture.md), [specific/unreal/content-and-performance](specific/unreal/content-and-performance.md) | 2026-10-25 |
 | 7 | [Epic Games, Asynchronous Asset Loading in Unreal Engine](https://dev.epicgames.com/documentation/en-us/unreal-engine/asynchronous-asset-loading-in-unreal-engine) | [specific/unreal/content-and-performance](specific/unreal/content-and-performance.md) | 2026-10-25 |
-| 7 | [Epic Games, Automation Test Framework in Unreal Engine](https://dev.epicgames.com/documentation/en-us/unreal-engine/automation-test-framework-in-unreal-engine) | [specific/unreal/testing](specific/unreal/testing.md) | 2026-10-25 |
+| 7 | [Epic Games, Automation Test Framework in Unreal Engine](https://dev.epicgames.com/documentation/en-us/unreal-engine/automation-test-framework-in-unreal-engine) | [specific/unreal/testing](specific/unreal/testing.md) | 2026-12-03 |
 | 7 | [Epic Games, Data Validation in Unreal Engine](https://dev.epicgames.com/documentation/en-us/unreal-engine/data-validation-in-unreal-engine) | [specific/unreal/content-and-performance](specific/unreal/content-and-performance.md) | 2026-10-25 |
 | 7 | [Epic Games, Game Features and Modular Gameplay in Unreal Engine](https://dev.epicgames.com/documentation/en-us/unreal-engine/game-features-and-modular-gameplay-in-unreal-engine) | [specific/unreal/project-structure](specific/unreal/project-structure.md) | 2026-10-25 |
 | 7 | [Epic Games, Game Mode and Game State in Unreal Engine](https://dev.epicgames.com/documentation/en-us/unreal-engine/game-mode-and-game-state-in-unreal-engine) | [specific/game-servers](specific/game-servers/README.md), [specific/unreal/code-architecture](specific/unreal/code-architecture.md) | 2026-10-25 |
@@ -908,7 +909,7 @@ This file is generated from [sources.csv](sources.csv) by `python3 scripts/rank.
 | 7 | [GitLab Docs, Deployment safety: Ensure only one deployment job runs at a time](https://docs.gitlab.com/ci/environments/deployment_safety/#ensure-only-one-deployment-job-runs-at-a-time) | [specific/gitlab-ci](specific/gitlab-ci/README.md) | 2026-10-25 |
 | 7 | [GitLab Docs, Deployment safety: Prevent outdated deployment jobs](https://docs.gitlab.com/ci/environments/deployment_safety/#prevent-outdated-deployment-jobs) | [specific/gitlab-ci](specific/gitlab-ci/README.md) | 2026-10-25 |
 | 7 | [GitLab Docs, Deployment safety: Protect production secrets](https://docs.gitlab.com/ci/environments/deployment_safety/#protect-production-secrets) | [specific/gitlab-ci](specific/gitlab-ci/README.md) | 2026-10-25 |
-| 7 | [GitLab Docs, Deprecated keywords: only / except](https://docs.gitlab.com/ci/yaml/deprecated_keywords/#only--except) | [specific/gitlab-ci](specific/gitlab-ci/README.md) | 2026-10-25 |
+| 7 | [GitLab Docs, Deprecated keywords: only / except](https://docs.gitlab.com/ci/yaml/deprecated_keywords/#only--except) | [specific/gitlab-ci](specific/gitlab-ci/README.md) | 2026-12-03 |
 | 7 | [GitLab Docs, Make jobs start earlier with needs](https://docs.gitlab.com/ci/yaml/needs/) | [specific/gitlab-ci](specific/gitlab-ci/README.md) | 2026-10-25 |
 | 7 | [GitLab Docs, Merge request pipelines](https://docs.gitlab.com/ci/pipelines/merge_request_pipelines/) | [specific/gitlab-ci](specific/gitlab-ci/README.md) | 2026-10-25 |
 | 7 | [GitLab Docs, Merge request pipelines: Run pipelines in the parent project](https://docs.gitlab.com/ci/pipelines/merge_request_pipelines/#run-pipelines-in-the-parent-project) | [specific/gitlab-ci](specific/gitlab-ci/README.md) | 2026-10-25 |
@@ -1149,31 +1150,31 @@ This file is generated from [sources.csv](sources.csv) by `python3 scripts/rank.
 | 7 | [Kubernetes, Images](https://kubernetes.io/docs/concepts/containers/images/) | [specific/kubernetes](specific/kubernetes/README.md) | 2026-10-24 |
 | 7 | [Kubernetes, Network policies](https://kubernetes.io/docs/concepts/services-networking/network-policies/) | [specific/kubernetes](specific/kubernetes/README.md) | 2026-10-24 |
 | 7 | [Kubernetes, Pod lifecycle: termination](https://kubernetes.io/docs/concepts/workloads/pods/pod-lifecycle/) | [specific/kubernetes](specific/kubernetes/README.md), [specific/nodejs](specific/nodejs/README.md) | 2026-10-24 |
-| 7 | [Laravel, Authorization](https://laravel.com/framework/docs/authorization#introduction) | [specific/laravel](specific/laravel/README.md) | 2026-11-01 |
-| 7 | [Laravel, Blade: displaying unescaped data](https://laravel.com/framework/docs/blade#displaying-unescaped-data) | [specific/laravel](specific/laravel/README.md) | 2026-11-01 |
-| 7 | [Laravel, Configuration: configuration caching](https://laravel.com/framework/docs/configuration#configuration-caching) | [specific/laravel](specific/laravel/README.md) | 2026-11-01 |
-| 7 | [Laravel, Configuration: environment file security](https://laravel.com/framework/docs/configuration#environment-file-security) | [specific/laravel](specific/laravel/README.md) | 2026-11-01 |
-| 7 | [Laravel, CSRF protection: preventing CSRF requests](https://laravel.com/framework/docs/csrf#preventing-csrf-requests) | [specific/laravel](specific/laravel/README.md) | 2026-11-01 |
-| 7 | [Laravel, Database: database transactions](https://laravel.com/framework/docs/database#database-transactions) | [specific/laravel](specific/laravel/README.md) | 2026-11-01 |
-| 7 | [Laravel, Deployment: debug mode](https://laravel.com/framework/docs/deployment#debug-mode) | [specific/laravel](specific/laravel/README.md) | 2026-11-01 |
-| 7 | [Laravel, Deployment: optimization](https://laravel.com/framework/docs/deployment#optimization) | [specific/laravel](specific/laravel/README.md) | 2026-11-01 |
-| 7 | [Laravel, Eloquent relationships: eager loading](https://laravel.com/framework/docs/eloquent-relationships#eager-loading) | [specific/laravel](specific/laravel/README.md) | 2026-11-01 |
-| 7 | [Laravel, Eloquent relationships: preventing lazy loading](https://laravel.com/framework/docs/eloquent-relationships#preventing-lazy-loading) | [specific/laravel](specific/laravel/README.md) | 2026-11-01 |
-| 7 | [Laravel, Eloquent: mass assignment](https://laravel.com/framework/docs/eloquent#mass-assignment) | [specific/laravel](specific/laravel/README.md) | 2026-11-01 |
-| 7 | [Laravel, File storage: file uploads](https://laravel.com/framework/docs/filesystem#file-uploads) | [specific/laravel](specific/laravel/README.md) | 2026-11-01 |
+| 7 | [Laravel, Authorization](https://laravel.com/php/docs/authorization#introduction) | [specific/laravel](specific/laravel/README.md) | 2026-11-01 |
+| 7 | [Laravel, Blade: displaying unescaped data](https://laravel.com/php/docs/blade#displaying-unescaped-data) | [specific/laravel](specific/laravel/README.md) | 2026-11-01 |
+| 7 | [Laravel, Configuration: configuration caching](https://laravel.com/php/docs/configuration#configuration-caching) | [specific/laravel](specific/laravel/README.md) | 2026-11-01 |
+| 7 | [Laravel, Configuration: environment file security](https://laravel.com/php/docs/configuration#environment-file-security) | [specific/laravel](specific/laravel/README.md) | 2026-11-01 |
+| 7 | [Laravel, CSRF protection: preventing CSRF requests](https://laravel.com/php/docs/csrf#preventing-csrf-requests) | [specific/laravel](specific/laravel/README.md) | 2026-11-01 |
+| 7 | [Laravel, Database: database transactions](https://laravel.com/php/docs/database#database-transactions) | [specific/laravel](specific/laravel/README.md) | 2026-11-01 |
+| 7 | [Laravel, Deployment: debug mode](https://laravel.com/php/docs/deployment#debug-mode) | [specific/laravel](specific/laravel/README.md) | 2026-11-01 |
+| 7 | [Laravel, Deployment: optimization](https://laravel.com/php/docs/deployment#optimization) | [specific/laravel](specific/laravel/README.md) | 2026-11-01 |
+| 7 | [Laravel, Eloquent relationships: eager loading](https://laravel.com/php/docs/eloquent-relationships#eager-loading) | [specific/laravel](specific/laravel/README.md) | 2026-11-01 |
+| 7 | [Laravel, Eloquent relationships: preventing lazy loading](https://laravel.com/php/docs/eloquent-relationships#preventing-lazy-loading) | [specific/laravel](specific/laravel/README.md) | 2026-11-01 |
+| 7 | [Laravel, Eloquent: mass assignment](https://laravel.com/php/docs/eloquent#mass-assignment) | [specific/laravel](specific/laravel/README.md) | 2026-11-01 |
+| 7 | [Laravel, File storage: file uploads](https://laravel.com/php/docs/filesystem#file-uploads) | [specific/laravel](specific/laravel/README.md) | 2026-11-01 |
 | 7 | [Laravel, Getting Started with Laravel (course)](https://laravel.com/learn/getting-started-with-laravel) | [specific/laravel](specific/laravel/README.md) | 2026-11-01 |
-| 7 | [Laravel, Migrations](https://laravel.com/framework/docs/migrations#introduction) | [specific/laravel](specific/laravel/README.md) | 2026-11-01 |
-| 7 | [Laravel, Query builder](https://laravel.com/framework/docs/queries#introduction) | [specific/laravel](specific/laravel/README.md) | 2026-11-01 |
-| 7 | [Laravel, Query builder: raw methods](https://laravel.com/framework/docs/queries#raw-methods) | [specific/laravel](specific/laravel/README.md) | 2026-11-01 |
-| 7 | [Laravel, Queues](https://laravel.com/framework/docs/queues#introduction) | [specific/laravel](specific/laravel/README.md) | 2026-11-01 |
-| 7 | [Laravel, Queues: dealing with failed jobs](https://laravel.com/framework/docs/queues#dealing-with-failed-jobs) | [specific/laravel](specific/laravel/README.md) | 2026-11-01 |
-| 7 | [Laravel, Queues: job expirations and timeouts](https://laravel.com/framework/docs/queues#job-expirations-and-timeouts) | [specific/laravel](specific/laravel/README.md) | 2026-11-01 |
-| 7 | [Laravel, Queues: jobs and database transactions](https://laravel.com/framework/docs/queues#jobs-and-database-transactions) | [specific/laravel](specific/laravel/README.md) | 2026-11-01 |
-| 7 | [Laravel, Release notes: support policy](https://laravel.com/framework/docs/releases#support-policy) | [specific/laravel](specific/laravel/README.md) | 2026-11-01 |
-| 7 | [Laravel, Testing: getting started](https://laravel.com/framework/docs/testing#introduction) | [specific/laravel](specific/laravel/README.md) | 2026-11-01 |
-| 7 | [Laravel, Upgrade guide](https://laravel.com/framework/docs/upgrade) | [specific/laravel](specific/laravel/README.md) | 2026-11-01 |
-| 7 | [Laravel, Validation: form request validation](https://laravel.com/framework/docs/validation#form-request-validation) | [specific/laravel](specific/laravel/README.md) | 2026-11-01 |
-| 7 | [Laravel, Validation: validating files](https://laravel.com/framework/docs/validation#validating-files) | [specific/laravel](specific/laravel/README.md) | 2026-11-01 |
+| 7 | [Laravel, Migrations](https://laravel.com/php/docs/migrations#introduction) | [specific/laravel](specific/laravel/README.md) | 2026-11-01 |
+| 7 | [Laravel, Query builder](https://laravel.com/php/docs/queries#introduction) | [specific/laravel](specific/laravel/README.md) | 2026-11-01 |
+| 7 | [Laravel, Query builder: raw methods](https://laravel.com/php/docs/queries#raw-methods) | [specific/laravel](specific/laravel/README.md) | 2026-11-01 |
+| 7 | [Laravel, Queues](https://laravel.com/php/docs/queues#introduction) | [specific/laravel](specific/laravel/README.md) | 2026-11-01 |
+| 7 | [Laravel, Queues: dealing with failed jobs](https://laravel.com/php/docs/queues#dealing-with-failed-jobs) | [specific/laravel](specific/laravel/README.md) | 2026-11-01 |
+| 7 | [Laravel, Queues: job expirations and timeouts](https://laravel.com/php/docs/queues#job-expirations-and-timeouts) | [specific/laravel](specific/laravel/README.md) | 2026-11-01 |
+| 7 | [Laravel, Queues: jobs and database transactions](https://laravel.com/php/docs/queues#jobs-and-database-transactions) | [specific/laravel](specific/laravel/README.md) | 2026-11-01 |
+| 7 | [Laravel, Release notes: support policy](https://laravel.com/php/docs/releases#support-policy) | [specific/laravel](specific/laravel/README.md) | 2026-11-01 |
+| 7 | [Laravel, Testing: getting started](https://laravel.com/php/docs/testing#introduction) | [specific/laravel](specific/laravel/README.md) | 2026-11-01 |
+| 7 | [Laravel, Upgrade guide](https://laravel.com/php/docs/upgrade) | [specific/laravel](specific/laravel/README.md) | 2026-11-01 |
+| 7 | [Laravel, Validation: form request validation](https://laravel.com/php/docs/validation#form-request-validation) | [specific/laravel](specific/laravel/README.md) | 2026-11-01 |
+| 7 | [Laravel, Validation: validating files](https://laravel.com/php/docs/validation#validating-files) | [specific/laravel](specific/laravel/README.md) | 2026-11-01 |
 | 7 | [Mario Casciaro and Luciano Mammino, Node.js Design Patterns (4th edition)](https://nodejsdesignpatterns.com/) | [specific/nodejs](specific/nodejs/README.md) | 2026-10-25 |
 | 7 | [Markus Winand, Use The Index, Luke](https://use-the-index-luke.com/) | [specific/postgres](specific/postgres/README.md) | 2026-10-25 |
 | 7 | [Martin, The Principles of OOD](http://butunclebob.com/ArticleS.UncleBob.PrinciplesOfOod) | [general/principles](general/principles.md) | 2026-10-24 |
@@ -1603,7 +1604,7 @@ This file is generated from [sources.csv](sources.csv) by `python3 scripts/rank.
 | 7 | [Software Engineering at Google, chapter 16: Monorepos](https://abseil.io/resources/swe-book/html/ch16.html#monorepos) | [general/repositories](general/repositories.md) | 2026-10-25 |
 | 7 | [Software Engineering at Google, chapter 16: The One-Version Rule](https://abseil.io/resources/swe-book/html/ch16.html#the_quotation_markone_versionquotation) | [general/repositories](general/repositories.md) | 2026-10-25 |
 | 7 | [Software Engineering at Google, chapter 21: Dependency Management](https://abseil.io/resources/swe-book/html/ch21.html) | [general/releases](general/releases.md) | 2026-10-25 |
-| 7 | [Software Engineering at Google, table of contents](https://abseil.io/resources/swe-book/html/toc.html) | [general/testing-delivery](general/testing-delivery.md) | 2026-10-24 |
+| 7 | [Software Engineering at Google, table of contents](https://abseil.io/resources/swe-book/html/toc.html) | [general/testing-delivery](general/testing-delivery.md) | 2026-12-03 |
 | 7 | [Spring Boot, Actuator endpoints: checking external state with Kubernetes probes](https://docs.spring.io/spring-boot/reference/actuator/endpoints.html#actuator.endpoints.kubernetes-probes.external-state) | [specific/spring-boot](specific/spring-boot/README.md) | 2026-11-01 |
 | 7 | [Spring Boot, Actuator endpoints: exposing endpoints](https://docs.spring.io/spring-boot/reference/actuator/endpoints.html#actuator.endpoints.exposing) | [specific/spring-boot](specific/spring-boot/README.md) | 2026-11-01 |
 | 7 | [Spring Boot, Actuator endpoints: Kubernetes probes](https://docs.spring.io/spring-boot/reference/actuator/endpoints.html#actuator.endpoints.kubernetes-probes) | [specific/spring-boot](specific/spring-boot/README.md) | 2026-11-01 |
@@ -1719,6 +1720,7 @@ This file is generated from [sources.csv](sources.csv) by `python3 scripts/rank.
 | 7 | [Supabase Docs, Storage Access Control: Access policies](https://supabase.com/docs/guides/storage/security/access-control#access-policies) | [specific/supabase](specific/supabase/README.md) | 2026-11-01 |
 | 7 | [Supabase Docs, Storage Buckets: Access model](https://supabase.com/docs/guides/storage/buckets/fundamentals#access-model) | [specific/supabase](specific/supabase/README.md) | 2026-11-01 |
 | 7 | [Supabase Docs, Testing Overview: Best practices](https://supabase.com/docs/guides/local-development/testing/overview#best-practices) | [specific/supabase](specific/supabase/README.md) | 2026-11-01 |
+| 7 | [Supabase, Migrating to Supabase CLI v3](https://supabase.com/docs/guides/local-development/cli/migrating-to-v3) | [specific/supabase](specific/supabase/README.md) | 2026-12-03 |
 | 7 | [Supabase, Production security checklist: Auth](https://supabase.com/docs/guides/security/production-checklist#auth) | [specific/supabase](specific/supabase/README.md) | 2026-11-10 |
 | 7 | [Supabase, Production security checklist: database](https://supabase.com/docs/guides/security/production-checklist#database) | [specific/supabase](specific/supabase/README.md) | 2026-11-10 |
 | 7 | [Svelte CLI, sv check](https://svelte.dev/docs/cli/sv-check) | [specific/svelte](specific/svelte/README.md) | 2026-10-25 |
@@ -1776,9 +1778,9 @@ This file is generated from [sources.csv](sources.csv) by `python3 scripts/rank.
 | 7 | [three.js manual](https://threejs.org/manual/) | [specific/web-games](specific/web-games/README.md) | 2026-11-01 |
 | 7 | [three.js manual, How to dispose of objects](https://threejs.org/manual/#how-to-dispose-of-objects) | [specific/web-games](specific/web-games/README.md) | 2026-11-01 |
 | 7 | [Trunk Based Development](https://trunkbaseddevelopment.com/) | [general/testing-delivery](general/testing-delivery.md) | 2026-10-24 |
-| 7 | [Twelve-Factor App, IV Backing services](https://12factor.net/backing-services) | [general/operations-reliability](general/operations-reliability.md) | 2026-10-24 |
+| 7 | [Twelve-Factor App, IV Backing services](https://12factor.net/backing-services) | [general/operations-reliability](general/operations-reliability.md) | 2026-12-03 |
 | 7 | [Twelve-Factor App, IX Disposability](https://12factor.net/disposability) | [general/operations-reliability](general/operations-reliability.md) | 2026-10-26 |
-| 7 | [Twelve-Factor App, VI Processes](https://12factor.net/processes) | [general/operations-reliability](general/operations-reliability.md), [general/security](general/security.md) | 2026-10-24 |
+| 7 | [Twelve-Factor App, VI Processes](https://12factor.net/processes) | [general/operations-reliability](general/operations-reliability.md), [general/security](general/security.md) | 2026-12-03 |
 | 7 | [Twelve-Factor App, XI Logs](https://12factor.net/logs) | [general/operations-reliability](general/operations-reliability.md) | 2026-10-26 |
 | 7 | [TypeScript Handbook, Choosing compiler options: I'm writing a library](https://www.typescriptlang.org/docs/handbook/modules/guides/choosing-compiler-options.html#im-writing-a-library) | [specific/typescript](specific/typescript/README.md) | 2026-10-25 |
 | 7 | [TypeScript Handbook, Choosing compiler options: I'm writing an app](https://www.typescriptlang.org/docs/handbook/modules/guides/choosing-compiler-options.html#im-writing-an-app) | [specific/typescript](specific/typescript/README.md) | 2026-10-25 |
@@ -1861,13 +1863,13 @@ This file is generated from [sources.csv](sources.csv) by `python3 scripts/rank.
 | 7 | [Unity, Render pipelines strategy for 2026](https://unity.com/topics/render-pipelines-strategy-for-2026) | [specific/unity/rendering](specific/unity/rendering.md) | 2026-10-31 |
 | 7 | [Unity, ScriptableObject event channels](https://unity.com/how-to/scriptableobjects-event-channels-game-code) | [specific/unity/code-architecture](specific/unity/code-architecture.md) | 2026-10-24 |
 | 7 | [Unity, Separate game data and logic with ScriptableObjects](https://unity.com/how-to/separate-game-data-logic-scriptable-objects) | [specific/unity/code-architecture](specific/unity/code-architecture.md) | 2026-10-24 |
-| 7 | [Unreal Engine, Automation Test Framework: test design guidelines](https://dev.epicgames.com/documentation/en-us/unreal-engine/automation-test-framework-in-unreal-engine#test-design-guidelines) | [specific/unreal/testing](specific/unreal/testing.md) | 2026-11-01 |
+| 7 | [Unreal Engine, Automation Test Framework: test design guidelines](https://dev.epicgames.com/documentation/en-us/unreal-engine/automation-test-framework-in-unreal-engine#test-design-guidelines) | [specific/unreal/testing](specific/unreal/testing.md) | 2026-12-03 |
 | 7 | [Unreal Engine, Blueprint Communication Usage](https://dev.epicgames.com/documentation/en-us/unreal-engine/blueprint-communication-usage-in-unreal-engine) | [specific/unreal/code-architecture](specific/unreal/code-architecture.md) | 2026-11-01 |
 | 7 | [Unreal Engine, BuildGraph](https://dev.epicgames.com/documentation/en-us/unreal-engine/buildgraph-for-unreal-engine) | [specific/unreal/project-structure](specific/unreal/project-structure.md) | 2026-11-01 |
 | 7 | [Unreal Engine, Common Memory and CPU Performance Considerations](https://dev.epicgames.com/documentation/en-us/unreal-engine/common-memory-and-cpu-performance-considerations-in-unreal-engine) | [specific/unreal/code-architecture](specific/unreal/code-architecture.md), [specific/unreal/content-and-performance](specific/unreal/content-and-performance.md) | 2026-11-01 |
 | 7 | [Unreal Engine, Crash Reporting in Unreal Engine](https://dev.epicgames.com/documentation/en-us/unreal-engine/crash-reporting-in-unreal-engine) | [specific/steam](specific/steam/README.md) | 2026-11-01 |
 | 7 | [Unreal Engine, Creating a Bundled PSO Cache](https://dev.epicgames.com/documentation/en-us/unreal-engine/manually-creating-bundled-pso-caches-in-unreal-engine) | [specific/unreal/rendering](specific/unreal/rendering.md) | 2026-10-31 |
-| 7 | [Unreal Engine, Data Driven Gameplay Elements](https://dev.epicgames.com/documentation/en-us/unreal-engine/data-driven-gameplay-elements-in-unreal-engine) | [specific/unreal/code-architecture](specific/unreal/code-architecture.md) | 2026-11-01 |
+| 7 | [Unreal Engine, Data Driven Gameplay Elements](https://dev.epicgames.com/documentation/en-us/unreal-engine/data-driven-gameplay-elements-in-unreal-engine) | [specific/unreal/code-architecture](specific/unreal/code-architecture.md) | 2026-12-03 |
 | 7 | [Unreal Engine, Enhanced Input](https://dev.epicgames.com/documentation/en-us/unreal-engine/enhanced-input-in-unreal-engine) | [specific/unreal/code-architecture](specific/unreal/code-architecture.md) | 2026-11-01 |
 | 7 | [Unreal Engine, Hardware and Software Specifications](https://dev.epicgames.com/documentation/en-us/unreal-engine/hardware-and-software-specifications-for-unreal-engine) | [specific/unreal/rendering](specific/unreal/rendering.md) | 2026-10-31 |
 | 7 | [Unreal Engine, Localization Overview](https://dev.epicgames.com/documentation/en-us/unreal-engine/localization-overview-for-unreal-engine) | [specific/unreal/content-and-performance](specific/unreal/content-and-performance.md) | 2026-10-26 |
@@ -2009,13 +2011,13 @@ This file is generated from [sources.csv](sources.csv) by `python3 scripts/rank.
 | 6 | [Angular, When to use @Service vs @Injectable](https://angular.dev/guide/di/creating-and-using-services#when-to-use-service-vs-injectable) | [specific/angular](specific/angular/README.md) | 2026-11-01 |
 | 6 | [Angular, Zoneless: using zoneless in TestBed](https://angular.dev/guide/zoneless#using-zoneless-in-testbed) | [specific/angular](specific/angular/README.md) | 2026-11-01 |
 | 6 | [angular-eslint, README](https://github.com/angular-eslint/angular-eslint/blob/main/README.md) | [specific/angular](specific/angular/README.md) | 2026-11-01 |
-| 6 | [Apache Kafka, Basic Kafka Operations: checking consumer position](https://kafka.apache.org/43/operations/basic-kafka-operations/#checking-consumer-position) | [specific/kafka](specific/kafka/README.md) | 2026-10-25 |
-| 6 | [Apache Kafka, Broker configs: group.share.delivery.count.limit](https://kafka.apache.org/43/configuration/broker-configs/#group.share.delivery.count.limit) | [specific/kafka](specific/kafka/README.md) | 2026-10-25 |
-| 6 | [Apache Kafka, Kafka Connect: error reporting](https://kafka.apache.org/43/kafka-connect/user-guide/#error-reporting-in-connect) | [specific/kafka](specific/kafka/README.md) | 2026-10-25 |
-| 6 | [Apache Kafka, Kafka Streams configs: errors.dead.letter.queue.topic.name](https://kafka.apache.org/43/configuration/kafka-streams-configs/#errors.dead.letter.queue.topic.name) | [specific/kafka](specific/kafka/README.md) | 2026-10-25 |
-| 6 | [Apache Kafka, KRaft: controllers](https://kafka.apache.org/43/operations/kraft/#controllers) | [specific/kafka](specific/kafka/README.md) | 2026-10-25 |
-| 6 | [Apache Kafka, Quick Start](https://kafka.apache.org/43/getting-started/quickstart/) | [specific/kafka](specific/kafka/README.md) | 2026-10-25 |
-| 6 | [Apache Kafka, Upgrading: notable changes in 4.2.0](https://kafka.apache.org/43/getting-started/upgrade/#notable-changes-in-420) | [specific/kafka](specific/kafka/README.md) | 2026-10-25 |
+| 6 | [Apache Kafka, Basic Kafka Operations: checking consumer position](https://kafka.apache.org/44/operations/basic-kafka-operations/#checking-consumer-position) | [specific/kafka](specific/kafka/README.md) | 2026-10-25 |
+| 6 | [Apache Kafka, Broker configs: group.share.delivery.count.limit](https://kafka.apache.org/44/configuration/broker-configs/#group.share.delivery.count.limit) | [specific/kafka](specific/kafka/README.md) | 2026-12-03 |
+| 6 | [Apache Kafka, Kafka Connect: error reporting](https://kafka.apache.org/44/kafka-connect/user-guide/#error-reporting-in-connect) | [specific/kafka](specific/kafka/README.md) | 2026-10-25 |
+| 6 | [Apache Kafka, Kafka Streams configs: errors.dead.letter.queue.topic.name](https://kafka.apache.org/44/configuration/kafka-streams-configs/#errors.dead.letter.queue.topic.name) | [specific/kafka](specific/kafka/README.md) | 2026-10-25 |
+| 6 | [Apache Kafka, KRaft: controllers](https://kafka.apache.org/44/operations/kraft/#controllers) | [specific/kafka](specific/kafka/README.md) | 2026-10-25 |
+| 6 | [Apache Kafka, Quick Start](https://kafka.apache.org/44/getting-started/quickstart/) | [specific/kafka](specific/kafka/README.md) | 2026-10-25 |
+| 6 | [Apache Kafka, Upgrading: notable changes in 4.2.0](https://kafka.apache.org/44/getting-started/upgrade/#notable-changes-in-420) | [specific/kafka](specific/kafka/README.md) | 2026-10-25 |
 | 6 | [Apicurio Registry, Content rule reference (3.3)](https://www.apicur.io/registry/docs/apicurio-registry/3.3.x/getting-started/assembly-rule-reference.html) | [specific/kafka](specific/kafka/README.md) | 2026-10-25 |
 | 6 | [Apollo Server, Configuring CORS: Preventing CSRF](https://www.apollographql.com/docs/apollo-server/security/cors#preventing-cross-site-request-forgery-csrf) | [specific/graphql](specific/graphql/README.md) | 2026-10-25 |
 | 6 | [Apollo, Safelisting with Persisted Queries: differences from automatic persisted queries](https://www.apollographql.com/docs/graphos/platform/security/persisted-queries#differences-from-automatic-persisted-queries) | [specific/graphql](specific/graphql/README.md) | 2026-10-25 |
@@ -2156,7 +2158,7 @@ This file is generated from [sources.csv](sources.csv) by `python3 scripts/rank.
 | 6 | [Epic Games, Introduction to performance profiling and configuration in Unreal Engine](https://dev.epicgames.com/documentation/en-us/unreal-engine/introduction-to-performance-profiling-and-configuration-in-unreal-engine) | [specific/gamedev](specific/gamedev/README.md), [specific/unreal/content-and-performance](specific/unreal/content-and-performance.md) | 2026-10-25 |
 | 6 | [Epic Games, Running Gauntlet Tests in Unreal Engine](https://dev.epicgames.com/documentation/en-us/unreal-engine/running-gauntlet-tests-in-unreal-engine) | [specific/unreal/testing](specific/unreal/testing.md) | 2026-10-25 |
 | 6 | [Epic Games, Static Code Analysis in Unreal Engine](https://dev.epicgames.com/documentation/en-us/unreal-engine/static-code-analysis-in-unreal-engine) | [specific/unreal/code-architecture](specific/unreal/code-architecture.md) | 2026-10-25 |
-| 6 | [Epic Games, Unreal Engine 5.7 API: FNetworkVersion::GetLocalNetworkVersion](https://dev.epicgames.com/documentation/en-us/unreal-engine/API/Runtime/Core/FNetworkVersion/GetLocalNetworkVersion?application_version=5.7) | [specific/game-servers](specific/game-servers/README.md) | 2026-11-10 |
+| 6 | [Epic Games, Unreal Engine 5.7 API: FNetworkVersion::GetLocalNetworkVersion](https://dev.epicgames.com/documentation/en-us/unreal-engine/API/Runtime/Core/FNetworkVersion/GetLocalNetworkVersion?application_version=5.7) | [specific/game-servers](specific/game-servers/README.md) | 2026-12-03 |
 | 6 | [Epic Games, Using Gameplay Tags in Unreal Engine](https://dev.epicgames.com/documentation/en-us/unreal-engine/using-gameplay-tags-in-unreal-engine) | [specific/unreal/code-architecture](specific/unreal/code-architecture.md) | 2026-11-10 |
 | 6 | [Epic Games, Using Google Play Asset Delivery in Unreal Engine](https://dev.epicgames.com/documentation/en-us/unreal-engine/using-google-play-asset-delivery-in-unreal-engine) | [specific/mobile-games](specific/mobile-games/README.md) | 2026-10-25 |
 | 6 | [Epic Games, Write Low-Level Tests in Unreal Engine](https://dev.epicgames.com/documentation/en-us/unreal-engine/write-low-level-tests-in-unreal-engine) | [specific/unreal/testing](specific/unreal/testing.md) | 2026-11-10 |
@@ -2399,7 +2401,7 @@ This file is generated from [sources.csv](sources.csv) by `python3 scripts/rank.
 | 6 | [GOV.UK, Make your website or app accessible and publish an accessibility statement: publish your statement](https://www.gov.uk/guidance/make-your-website-or-app-accessible-and-publish-an-accessibility-statement#publish-your-accessibility-statement) | [general/accessibility](general/accessibility.md) | 2026-11-01 |
 | 6 | [GOV.UK, Understanding accessibility requirements for public sector bodies](https://www.gov.uk/guidance/accessibility-requirements-for-public-sector-websites-and-apps) | [general/accessibility](general/accessibility.md) | 2026-11-01 |
 | 6 | [GraphQL best practices](https://graphql.org/learn/best-practices/) | [general/api-design](general/api-design.md), [specific/graphql](specific/graphql/README.md) | 2026-10-24 |
-| 6 | [GraphQL ESLint, no-deprecated](https://the-guild.dev/graphql/eslint/rules/no-deprecated) | [specific/graphql](specific/graphql/README.md) | 2026-10-25 |
+| 6 | [GraphQL ESLint, no-deprecated](https://the-guild.dev/graphql/eslint/rules/no-deprecated) | [specific/graphql](specific/graphql/README.md) | 2026-12-03 |
 | 6 | [GraphQL ESLint, relay-arguments](https://the-guild.dev/graphql/eslint/rules/relay-arguments) | [specific/graphql](specific/graphql/README.md) | 2026-10-25 |
 | 6 | [GraphQL ESLint, relay-page-info](https://the-guild.dev/graphql/eslint/rules/relay-page-info) | [specific/graphql](specific/graphql/README.md) | 2026-10-25 |
 | 6 | [GraphQL ESLint, require-deprecation-date](https://the-guild.dev/graphql/eslint/rules/require-deprecation-date) | [specific/graphql](specific/graphql/README.md) | 2026-10-25 |
@@ -2430,7 +2432,7 @@ This file is generated from [sources.csv](sources.csv) by `python3 scripts/rank.
 | 6 | [Heroic Labs, Nakama user accounts: virtual wallet](https://heroiclabs.com/docs/nakama/concepts/user-accounts/#virtual-wallet) | [specific/game-servers](specific/game-servers/README.md) | 2026-11-01 |
 | 6 | [Hibernate, A Short Guide to Hibernate 7: many-to-one](https://docs.hibernate.org/orm/7.4/introduction/html_single/#many-to-one) | [specific/spring-boot](specific/spring-boot/README.md) | 2026-11-01 |
 | 6 | [Hibernate, A Short Guide to Hibernate 7: testing persistence logic](https://docs.hibernate.org/orm/7.4/introduction/html_single/#testing) | [specific/spring-boot](specific/spring-boot/README.md) | 2026-11-01 |
-| 6 | [Humble Object pattern](http://xunitpatterns.com/Humble%20Object.html) | [specific/unity/code-architecture](specific/unity/code-architecture.md), [specific/unity/testing](specific/unity/testing.md) | 2026-10-24 |
+| 6 | [Humble Object pattern](http://xunitpatterns.com/Humble%20Object.html) | [specific/unity/code-architecture](specific/unity/code-architecture.md), [specific/unity/testing](specific/unity/testing.md) | 2026-12-03 |
 | 6 | [Hyrum's Law](https://www.hyrumslaw.com/) | [general/api-design](general/api-design.md) | 2026-10-24 |
 | 6 | [ICO, Storage and access technologies: what are the exceptions?](https://ico.org.uk/for-organisations/direct-marketing-and-privacy-and-electronic-communications/guidance-on-the-use-of-storage-and-access-technologies/what-are-the-exceptions/) | [general/privacy](general/privacy.md) | 2026-10-26 |
 | 6 | [IETF, RFC 8594: The Sunset HTTP Header Field](https://www.rfc-editor.org/rfc/rfc8594.html) | [general/releases](general/releases.md) | 2026-10-25 |
@@ -2458,32 +2460,32 @@ This file is generated from [sources.csv](sources.csv) by `python3 scripts/rank.
 | 6 | [Laracasts, Laravel From Scratch (2026 Edition)](https://laracasts.com/series/laravel-from-scratch-2026) | [specific/laravel](specific/laravel/README.md) | 2026-11-01 |
 | 6 | [Larastan, PHPStan extension for Laravel](https://github.com/larastan/larastan) | [specific/laravel](specific/laravel/README.md) | 2026-11-01 |
 | 6 | [Larastan, Rules](https://github.com/larastan/larastan/blob/3.x/docs/rules.md) | [specific/laravel](specific/laravel/README.md) | 2026-11-01 |
-| 6 | [Laravel, Authorization: authorizing actions via middleware](https://laravel.com/framework/docs/authorization#via-middleware) | [specific/laravel](specific/laravel/README.md) | 2026-11-01 |
-| 6 | [Laravel, Authorization: guest users](https://laravel.com/framework/docs/authorization#guest-users) | [specific/laravel](specific/laravel/README.md) | 2026-11-01 |
-| 6 | [Laravel, Blade: rendering JSON](https://laravel.com/framework/docs/blade#rendering-json) | [specific/laravel](specific/laravel/README.md) | 2026-11-01 |
-| 6 | [Laravel, Configuration: encrypting environment files](https://laravel.com/framework/docs/configuration#encrypting-environment-files) | [specific/laravel](specific/laravel/README.md) | 2026-11-01 |
-| 6 | [Laravel, CSRF protection: excluding URIs](https://laravel.com/framework/docs/csrf#csrf-excluding-uris) | [specific/laravel](specific/laravel/README.md) | 2026-11-01 |
-| 6 | [Laravel, Database testing: model factories](https://laravel.com/framework/docs/database-testing#model-factories) | [specific/laravel](specific/laravel/README.md) | 2026-11-01 |
-| 6 | [Laravel, Database testing: resetting the database after each test](https://laravel.com/framework/docs/database-testing#resetting-the-database-after-each-test) | [specific/laravel](specific/laravel/README.md) | 2026-11-01 |
-| 6 | [Laravel, Database: handling deadlocks](https://laravel.com/framework/docs/database#handling-deadlocks) | [specific/laravel](specific/laravel/README.md) | 2026-11-01 |
-| 6 | [Laravel, Database: running a select query](https://laravel.com/framework/docs/database#running-a-select-query) | [specific/laravel](specific/laravel/README.md) | 2026-11-01 |
-| 6 | [Laravel, Database: running an unprepared statement](https://laravel.com/framework/docs/database#running-an-unprepared-statement) | [specific/laravel](specific/laravel/README.md) | 2026-11-01 |
-| 6 | [Laravel, Deployment: Nginx](https://laravel.com/framework/docs/deployment#nginx) | [specific/laravel](specific/laravel/README.md) | 2026-11-01 |
-| 6 | [Laravel, Deployment: reloading services](https://laravel.com/framework/docs/deployment#reloading-services) | [specific/laravel](specific/laravel/README.md) | 2026-11-01 |
-| 6 | [Laravel, Eloquent: allowing mass assignment](https://laravel.com/framework/docs/eloquent#allowing-mass-assignment) | [specific/laravel](specific/laravel/README.md) | 2026-11-01 |
-| 6 | [Laravel, Eloquent: mass assignment exceptions](https://laravel.com/framework/docs/eloquent#mass-assignment-exceptions) | [specific/laravel](specific/laravel/README.md) | 2026-11-01 |
-| 6 | [Laravel, Encryption: configuration](https://laravel.com/framework/docs/encryption#configuration) | [specific/laravel](specific/laravel/README.md) | 2026-11-01 |
-| 6 | [Laravel, Encryption: gracefully rotating encryption keys](https://laravel.com/framework/docs/encryption#gracefully-rotating-encryption-keys) | [specific/laravel](specific/laravel/README.md) | 2026-11-01 |
-| 6 | [Laravel, File storage: other uploaded file information](https://laravel.com/framework/docs/filesystem#other-uploaded-file-information) | [specific/laravel](specific/laravel/README.md) | 2026-11-01 |
-| 6 | [Laravel, File storage: specifying a file name](https://laravel.com/framework/docs/filesystem#specifying-a-file-name) | [specific/laravel](specific/laravel/README.md) | 2026-11-01 |
-| 6 | [Laravel, Horizon](https://laravel.com/framework/docs/horizon) | [specific/laravel](specific/laravel/README.md) | 2026-11-01 |
-| 6 | [Laravel, HTTP tests: making requests](https://laravel.com/framework/docs/http-tests#making-requests) | [specific/laravel](specific/laravel/README.md) | 2026-11-01 |
-| 6 | [Laravel, Migrations: forcing migrations to run in production](https://laravel.com/framework/docs/migrations#forcing-migrations-to-run-in-production) | [specific/laravel](specific/laravel/README.md) | 2026-11-01 |
-| 6 | [Laravel, Migrations: isolating migration execution](https://laravel.com/framework/docs/migrations#isolating-migration-execution) | [specific/laravel](specific/laravel/README.md) | 2026-11-01 |
-| 6 | [Laravel, Pint: running Pint](https://laravel.com/framework/docs/pint#running-pint) | [specific/laravel](specific/laravel/README.md) | 2026-11-01 |
-| 6 | [Laravel, Validation: authorizing form requests](https://laravel.com/framework/docs/validation#authorizing-form-requests) | [specific/laravel](specific/laravel/README.md) | 2026-11-01 |
-| 6 | [Laravel, Validation: validating file types](https://laravel.com/framework/docs/validation#validating-files-file-types) | [specific/laravel](specific/laravel/README.md) | 2026-11-01 |
-| 6 | [Laravel, Validation: working with validated input](https://laravel.com/framework/docs/validation#working-with-validated-input) | [specific/laravel](specific/laravel/README.md) | 2026-11-01 |
+| 6 | [Laravel, Authorization: authorizing actions via middleware](https://laravel.com/php/docs/authorization#via-middleware) | [specific/laravel](specific/laravel/README.md) | 2026-11-01 |
+| 6 | [Laravel, Authorization: guest users](https://laravel.com/php/docs/authorization#guest-users) | [specific/laravel](specific/laravel/README.md) | 2026-11-01 |
+| 6 | [Laravel, Blade: rendering JSON](https://laravel.com/php/docs/blade#rendering-json) | [specific/laravel](specific/laravel/README.md) | 2026-11-01 |
+| 6 | [Laravel, Configuration: encrypting environment files](https://laravel.com/php/docs/configuration#encrypting-environment-files) | [specific/laravel](specific/laravel/README.md) | 2026-11-01 |
+| 6 | [Laravel, CSRF protection: excluding URIs](https://laravel.com/php/docs/csrf#csrf-excluding-uris) | [specific/laravel](specific/laravel/README.md) | 2026-11-01 |
+| 6 | [Laravel, Database testing: model factories](https://laravel.com/php/docs/database-testing#model-factories) | [specific/laravel](specific/laravel/README.md) | 2026-11-01 |
+| 6 | [Laravel, Database testing: resetting the database after each test](https://laravel.com/php/docs/database-testing#resetting-the-database-after-each-test) | [specific/laravel](specific/laravel/README.md) | 2026-11-01 |
+| 6 | [Laravel, Database: handling deadlocks](https://laravel.com/php/docs/database#handling-deadlocks) | [specific/laravel](specific/laravel/README.md) | 2026-11-01 |
+| 6 | [Laravel, Database: running a select query](https://laravel.com/php/docs/database#running-a-select-query) | [specific/laravel](specific/laravel/README.md) | 2026-11-01 |
+| 6 | [Laravel, Database: running an unprepared statement](https://laravel.com/php/docs/database#running-an-unprepared-statement) | [specific/laravel](specific/laravel/README.md) | 2026-11-01 |
+| 6 | [Laravel, Deployment: Nginx](https://laravel.com/php/docs/deployment#nginx) | [specific/laravel](specific/laravel/README.md) | 2026-11-01 |
+| 6 | [Laravel, Deployment: reloading services](https://laravel.com/php/docs/deployment#reloading-services) | [specific/laravel](specific/laravel/README.md) | 2026-11-01 |
+| 6 | [Laravel, Eloquent: allowing mass assignment](https://laravel.com/php/docs/eloquent#allowing-mass-assignment) | [specific/laravel](specific/laravel/README.md) | 2026-11-01 |
+| 6 | [Laravel, Eloquent: mass assignment exceptions](https://laravel.com/php/docs/eloquent#mass-assignment-exceptions) | [specific/laravel](specific/laravel/README.md) | 2026-11-01 |
+| 6 | [Laravel, Encryption: configuration](https://laravel.com/php/docs/encryption#configuration) | [specific/laravel](specific/laravel/README.md) | 2026-11-01 |
+| 6 | [Laravel, Encryption: gracefully rotating encryption keys](https://laravel.com/php/docs/encryption#gracefully-rotating-encryption-keys) | [specific/laravel](specific/laravel/README.md) | 2026-11-01 |
+| 6 | [Laravel, File storage: other uploaded file information](https://laravel.com/php/docs/filesystem#other-uploaded-file-information) | [specific/laravel](specific/laravel/README.md) | 2026-11-01 |
+| 6 | [Laravel, File storage: specifying a file name](https://laravel.com/php/docs/filesystem#specifying-a-file-name) | [specific/laravel](specific/laravel/README.md) | 2026-11-01 |
+| 6 | [Laravel, Horizon](https://laravel.com/php/docs/horizon) | [specific/laravel](specific/laravel/README.md) | 2026-11-01 |
+| 6 | [Laravel, HTTP tests: making requests](https://laravel.com/php/docs/http-tests#making-requests) | [specific/laravel](specific/laravel/README.md) | 2026-11-01 |
+| 6 | [Laravel, Migrations: forcing migrations to run in production](https://laravel.com/php/docs/migrations#forcing-migrations-to-run-in-production) | [specific/laravel](specific/laravel/README.md) | 2026-11-01 |
+| 6 | [Laravel, Migrations: isolating migration execution](https://laravel.com/php/docs/migrations#isolating-migration-execution) | [specific/laravel](specific/laravel/README.md) | 2026-11-01 |
+| 6 | [Laravel, Pint: running Pint](https://laravel.com/php/docs/pint#running-pint) | [specific/laravel](specific/laravel/README.md) | 2026-11-01 |
+| 6 | [Laravel, Validation: authorizing form requests](https://laravel.com/php/docs/validation#authorizing-form-requests) | [specific/laravel](specific/laravel/README.md) | 2026-11-01 |
+| 6 | [Laravel, Validation: validating file types](https://laravel.com/php/docs/validation#validating-files-file-types) | [specific/laravel](specific/laravel/README.md) | 2026-11-01 |
+| 6 | [Laravel, Validation: working with validated input](https://laravel.com/php/docs/validation#working-with-validated-input) | [specific/laravel](specific/laravel/README.md) | 2026-11-01 |
 | 6 | [Lighthouse CI, configuration and assertions](https://github.com/GoogleChrome/lighthouse-ci/blob/main/docs/configuration.md) | [specific/nextjs](specific/nextjs/README.md), [specific/web-games](specific/web-games/README.md), [specific/web](specific/web/README.md) | 2026-10-25 |
 | 6 | [Matt Pocock, Total TypeScript Essentials](https://www.totaltypescript.com/books/total-typescript-essentials) | [specific/typescript](specific/typescript/README.md) | 2026-10-25 |
 | 6 | [MDN, Accessibility tooling and assistive technology](https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/Accessibility/Tooling) | [specific/web](specific/web/README.md) | 2026-10-25 |
@@ -2825,7 +2827,7 @@ This file is generated from [sources.csv](sources.csv) by `python3 scripts/rank.
 | 6 | [Testing in .NET](https://learn.microsoft.com/en-us/dotnet/core/testing/) | [specific/dotnet](specific/dotnet/README.md) | 2026-10-24 |
 | 6 | [Testing Library, Async methods](https://testing-library.com/docs/dom-testing-library/api-async/) | [specific/web](specific/web/README.md) | 2026-10-26 |
 | 6 | [TFLint, Terraform ruleset rules](https://github.com/terraform-linters/tflint-ruleset-terraform/blob/main/docs/rules/README.md) | [specific/terraform](specific/terraform/README.md) | 2026-10-25 |
-| 6 | [The Architecture of Open Source Applications](https://aosabook.org/en/) | [general/reading-list](general/reading-list.md) | 2026-10-24 |
+| 6 | [The Architecture of Open Source Applications](https://aosabook.org/en/) | [general/reading-list](general/reading-list.md) | 2026-12-03 |
 | 6 | [The Software Architect Elevator](https://architectelevator.com/book/) | [general/reading-list](general/reading-list.md) | 2026-10-24 |
 | 6 | [Thoughtworks Radar, Inverse Conway Maneuver](https://www.thoughtworks.com/radar/techniques/inverse-conway-maneuver) | [general/principles](general/principles.md) | 2026-10-24 |
 | 6 | [Tom Looman, Unreal Engine C++ Complete Guide](https://tomlooman.com/unreal-engine-cpp-guide/) | [specific/unreal](specific/unreal/README.md) | 2026-10-25 |
@@ -2895,7 +2897,7 @@ This file is generated from [sources.csv](sources.csv) by `python3 scripts/rank.
 | 6 | [Unreal Engine, Blueprint Interface](https://dev.epicgames.com/documentation/en-us/unreal-engine/blueprint-interface-in-unreal-engine) | [specific/unreal/code-architecture](specific/unreal/code-architecture.md) | 2026-11-01 |
 | 6 | [Unreal Engine, Common UI Plugin for Advanced User Interfaces](https://dev.epicgames.com/documentation/en-us/unreal-engine/common-ui-plugin-for-advanced-user-interfaces-in-unreal-engine) | [specific/unreal/code-architecture](specific/unreal/code-architecture.md) | 2026-11-01 |
 | 6 | [Unreal Engine, CQTest Test Framework](https://dev.epicgames.com/documentation/en-us/unreal-engine/cqtest-test-framework-for-unreal-engine) | [specific/unreal/testing](specific/unreal/testing.md) | 2026-11-01 |
-| 6 | [Unreal Engine, Developers Folder](https://dev.epicgames.com/documentation/en-us/unreal-engine/developers-folder-in-unreal-engine) | [specific/unreal/project-structure](specific/unreal/project-structure.md) | 2026-11-01 |
+| 6 | [Unreal Engine, Developers Folder](https://dev.epicgames.com/documentation/en-us/unreal-engine/developers-folder-in-unreal-engine) | [specific/unreal/project-structure](specific/unreal/project-structure.md) | 2026-12-03 |
 | 6 | [Unreal Engine, Directory Structure](https://dev.epicgames.com/documentation/en-us/unreal-engine/unreal-engine-directory-structure) | [specific/unreal/project-structure](specific/unreal/project-structure.md) | 2026-11-01 |
 | 6 | [Unreal Engine, Functional Testing](https://dev.epicgames.com/documentation/en-us/unreal-engine/functional-testing-in-unreal-engine) | [specific/unreal/testing](specific/unreal/testing.md) | 2026-11-01 |
 | 6 | [Unreal Engine, Gameplay Timers](https://dev.epicgames.com/documentation/en-us/unreal-engine/gameplay-timers-in-unreal-engine) | [specific/unreal/code-architecture](specific/unreal/code-architecture.md) | 2026-11-01 |
@@ -2989,7 +2991,7 @@ This file is generated from [sources.csv](sources.csv) by `python3 scripts/rank.
 | 5 | [angular-eslint, template/prefer-control-flow](https://github.com/angular-eslint/angular-eslint/blob/main/packages/eslint-plugin-template/docs/rules/prefer-control-flow.md) | [specific/angular](specific/angular/README.md) | 2026-11-01 |
 | 5 | [Anthropic skills repository](https://github.com/anthropics/skills) | [general/ai-systems](general/ai-systems.md) | 2026-10-24 |
 | 5 | [Anton Babenko, Terraform Best Practices](https://www.terraform-best-practices.com/) | [specific/terraform](specific/terraform/README.md) | 2026-10-25 |
-| 5 | [Apache Kafka, CreateTopicPolicy API](https://kafka.apache.org/43/javadoc/org/apache/kafka/server/policy/CreateTopicPolicy.html) | [specific/kafka](specific/kafka/README.md) | 2026-10-25 |
+| 5 | [Apache Kafka, CreateTopicPolicy API](https://kafka.apache.org/44/javadoc/org/apache/kafka/server/policy/CreateTopicPolicy.html) | [specific/kafka](specific/kafka/README.md) | 2026-10-25 |
 | 5 | [API Extractor, The API report](https://api-extractor.com/pages/overview/demo_api_report/) | [general/releases](general/releases.md) | 2026-10-25 |
 | 5 | [Arm Learning Paths, Analyze shader program performance with Mali Offline Compiler](https://learn.arm.com/learning-paths/mobile-graphics-and-gaming/ams/malioc/) | [specific/graphics](specific/graphics/README.md) | 2026-10-31 |
 | 5 | [Arm, Mali Offline Compiler User Guide 8.6 (PDF)](https://documentation-service.arm.com/static/674866c827eda361ad4dc590) | [specific/graphics](specific/graphics/README.md) | 2026-10-31 |
@@ -3146,7 +3148,7 @@ This file is generated from [sources.csv](sources.csv) by `python3 scripts/rank.
 | 5 | [Kyverno policy, require requests and limits](https://kyverno.io/policies/best-practices-vpol/require-pod-requests-limits/require-pod-requests-limits/) | [specific/kubernetes](specific/kubernetes/README.md) | 2026-11-10 |
 | 5 | [Larastan, Rules: JobDispatchedInTransactionUsesAfterCommitRule](https://github.com/larastan/larastan/blob/3.x/docs/rules.md#jobdispatchedintransactionusesaftercommitrule) | [specific/laravel](specific/laravel/README.md) | 2026-11-01 |
 | 5 | [Larastan, Rules: NoEnvCallsOutsideOfConfig](https://github.com/larastan/larastan/blob/3.x/docs/rules.md#noenvcallsoutsideofconfig) | [specific/laravel](specific/laravel/README.md) | 2026-11-01 |
-| 5 | [Laravel, Pint: presets](https://laravel.com/framework/docs/pint#presets) | [specific/laravel](specific/laravel/README.md) | 2026-11-01 |
+| 5 | [Laravel, Pint: presets](https://laravel.com/php/docs/pint#presets) | [specific/laravel](specific/laravel/README.md) | 2026-11-01 |
 | 5 | [Marc-André Giroux, Production Ready GraphQL](https://book.productionreadygraphql.com/) | [specific/graphql](specific/graphql/README.md) | 2026-10-25 |
 | 5 | [MDN, Progressive enhancement (glossary)](https://developer.mozilla.org/en-US/docs/Glossary/Progressive_Enhancement) | [specific/web](specific/web/README.md) | 2026-10-25 |
 | 5 | [Microsoft, Azure landing zone documentation (IaC accelerator)](https://azure.github.io/Azure-Landing-Zones/) | [specific/azure](specific/azure/README.md) | 2026-10-25 |

@@ -12,7 +12,7 @@ Sources drift. Pages move, get retired, or change their advice (for example, Uni
 
 - If the user named URLs, use those.
 - Otherwise start with the parked pages: the URLs in the "Temporarily unavailable" part of `exclude` in `lychee.toml`. The link checks skip them, so only this re-check notices when they're back.
-- Then run `python3 scripts/verify_sources.py` and take every BROKEN, RETIRED, SUSPECT and MOVED source. MOVED means a permanent redirect (301 or 308): the link still works, but should point to the new address.
+- Then run `python3 scripts/verify_sources.py` and take every BROKEN, RETIRED, SUSPECT, MOVED and UNREACHABLE source. MOVED means a permanent redirect (301 or 308): the link still works, but should point to the new address. UNREACHABLE means no connection at all (no DNS record, a timeout or a TLS error). It doesn't fail the script, but the link check fails on it: try it again, and if it still fails, handle it as a broken page.
 - Then fill the batch from `python3 scripts/verify_sources.py --stale --max-age 0`, oldest first. Default batch size: 20.
 
 ## 2. Check each source

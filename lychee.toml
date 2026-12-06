@@ -55,6 +55,12 @@ exclude = [
   # the Laravel YouTube channel, which has no such course, and there's no retirement notice.
   # It's back when the URL loads a course page again.
   '^https://laravel\.com/learn/getting-started-with-laravel$',
+  # 2026-12-06: the registrar put patterns.dev on "client hold", so the domain isn't in DNS
+  # (RDAP at https://pubapi.registry.google/rdap/domain/patterns.dev). Its registration was
+  # renewed until 2027-11-24, so it's likely to come back; no new address was found.
+  # It's back when https://www.patterns.dev/ loads again.
+  '^https://www\.patterns\.dev/$',
+  '^https://www\.patterns\.dev/vue/$',
   # Template placeholders.
   '^https://example\.com/',
 ]

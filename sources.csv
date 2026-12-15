@@ -1807,7 +1807,7 @@ score,title,url,verified
 7,"Unity Manual, Configurable Enter Play Mode",https://docs.unity3d.com/Manual/configurable-enter-play-mode.html,2026-10-24
 7,"Unity Manual, Dedicated Server optimizations",https://docs.unity3d.com/Manual/dedicated-server-optimizations.html,2026-11-01
 7,"Unity Manual, Deploy a Web application",https://docs.unity3d.com/Manual/webgl-deploying.html,2026-11-01
-7,"Unity Manual, Domain reloading",https://docs.unity3d.com/Manual/domain-reloading.html,2026-10-24
+7,"Unity Manual, Domain reloading",https://docs.unity3d.com/Manual/domain-reloading.html,2026-12-15
 7,"Unity Manual, How Unity compiles branching shaders",https://docs.unity3d.com/Manual/shader-conditionals-choose-a-type.html,2026-10-31
 7,"Unity Manual, Install and use an existing analyzer",https://docs.unity3d.com/Manual/install-existing-analyzer.html,2026-10-25
 7,"Unity Manual, Introduction to Dedicated Server",https://docs.unity3d.com/Manual/dedicated-server-introduction.html,2026-11-01
@@ -1831,8 +1831,8 @@ score,title,url,verified
 7,"Unity Manual, Trace and manage PSO data collections",https://docs.unity3d.com/Manual/shader-pso-trace.html,2026-10-31
 7,"Unity Manual, Version control",https://docs.unity3d.com/Manual/VersionControl.html,2026-10-24
 7,"Unity Manual, Warm up PSOs",https://docs.unity3d.com/Manual/shader-prewarm.html,2026-10-31
+7,"Unity Project Auditor, code reloading issues",https://docs.unity.com/en-us/engine/current/manual/analysis/project-auditor/project-issues#code-reloading-issues,2026-12-15
 7,"Unity Project Auditor, Code view reference",https://docs.unity3d.com/Manual/project-auditor/code-view-reference.html,2026-10-25
-7,"Unity Project Auditor, domain reloading issues",https://docs.unity3d.com/Manual/project-auditor/domain-reloading-issues.html,2026-10-25
 7,"Unity Project Auditor, Shaders view reference",https://docs.unity3d.com/Manual/project-auditor/shaders-view-reference.html,2026-10-31
 7,"Unity Scripting API, ObjectPool",https://docs.unity3d.com/ScriptReference/Pool.ObjectPool_1.html,2026-10-24
 7,"Unity Test Framework, Edit Mode vs. Play Mode tests",https://docs.unity3d.com/Manual/test-framework/edit-mode-vs-play-mode-tests.html,2026-10-24

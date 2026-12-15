@@ -1826,7 +1826,7 @@ This file is generated from [sources.csv](sources.csv) by `python3 scripts/rank.
 | 7 | [Unity Manual, Configurable Enter Play Mode](https://docs.unity3d.com/Manual/configurable-enter-play-mode.html) | [specific/unity/project-structure](specific/unity/project-structure.md) | 2026-10-24 |
 | 7 | [Unity Manual, Dedicated Server optimizations](https://docs.unity3d.com/Manual/dedicated-server-optimizations.html) | [specific/game-servers](specific/game-servers/README.md) | 2026-11-01 |
 | 7 | [Unity Manual, Deploy a Web application](https://docs.unity3d.com/Manual/webgl-deploying.html) | [specific/web-games](specific/web-games/README.md) | 2026-11-01 |
-| 7 | [Unity Manual, Domain reloading](https://docs.unity3d.com/Manual/domain-reloading.html) | [specific/unity/project-structure](specific/unity/project-structure.md) | 2026-10-24 |
+| 7 | [Unity Manual, Domain reloading](https://docs.unity3d.com/Manual/domain-reloading.html) | [specific/unity/project-structure](specific/unity/project-structure.md) | 2026-12-15 |
 | 7 | [Unity Manual, How Unity compiles branching shaders](https://docs.unity3d.com/Manual/shader-conditionals-choose-a-type.html) | [specific/unity/rendering](specific/unity/rendering.md) | 2026-10-31 |
 | 7 | [Unity Manual, Install and use an existing analyzer](https://docs.unity3d.com/Manual/install-existing-analyzer.html) | [specific/unity/content-and-performance](specific/unity/content-and-performance.md) | 2026-10-25 |
 | 7 | [Unity Manual, Introduction to Dedicated Server](https://docs.unity3d.com/Manual/dedicated-server-introduction.html) | [specific/game-servers](specific/game-servers/README.md) | 2026-11-01 |
@@ -1850,8 +1850,8 @@ This file is generated from [sources.csv](sources.csv) by `python3 scripts/rank.
 | 7 | [Unity Manual, Trace and manage PSO data collections](https://docs.unity3d.com/Manual/shader-pso-trace.html) | [specific/unity/rendering](specific/unity/rendering.md) | 2026-10-31 |
 | 7 | [Unity Manual, Version control](https://docs.unity3d.com/Manual/VersionControl.html) | [specific/unity/project-structure](specific/unity/project-structure.md) | 2026-10-24 |
 | 7 | [Unity Manual, Warm up PSOs](https://docs.unity3d.com/Manual/shader-prewarm.html) | [specific/unity/rendering](specific/unity/rendering.md) | 2026-10-31 |
+| 7 | [Unity Project Auditor, code reloading issues](https://docs.unity.com/en-us/engine/current/manual/analysis/project-auditor/project-issues#code-reloading-issues) | [specific/unity/project-structure](specific/unity/project-structure.md) | 2026-12-15 |
 | 7 | [Unity Project Auditor, Code view reference](https://docs.unity3d.com/Manual/project-auditor/code-view-reference.html) | [specific/unity/content-and-performance](specific/unity/content-and-performance.md) | 2026-10-25 |
-| 7 | [Unity Project Auditor, domain reloading issues](https://docs.unity3d.com/Manual/project-auditor/domain-reloading-issues.html) | [specific/unity/project-structure](specific/unity/project-structure.md) | 2026-10-25 |
 | 7 | [Unity Project Auditor, Shaders view reference](https://docs.unity3d.com/Manual/project-auditor/shaders-view-reference.html) | [specific/unity/rendering](specific/unity/rendering.md) | 2026-10-31 |
 | 7 | [Unity Scripting API, ObjectPool](https://docs.unity3d.com/ScriptReference/Pool.ObjectPool_1.html) | [specific/unity/content-and-performance](specific/unity/content-and-performance.md) | 2026-10-24 |
 | 7 | [Unity Test Framework, Edit Mode vs. Play Mode tests](https://docs.unity3d.com/Manual/test-framework/edit-mode-vs-play-mode-tests.html) | [specific/unity/testing](specific/unity/testing.md) | 2026-10-24 |

@@ -9,11 +9,16 @@ Usage:
                                                  misses them. Also list sources that moved: a permanent
                                                  redirect (301 or 308) to a new address. They still work,
                                                  so they don't fail, but their links should be updated.
+                                                 Sources that don't answer properly (no DNS record, a
+                                                 timeout, a TLS error or a server error, HTTP 502-504) are
+                                                 listed as unreachable but don't fail: outages are usually
+                                                 temporary, and the monthly source re-check follows up.
   python3 scripts/verify_sources.py --stale      List sources whose verified date is older than --max-age
                                                  days (default 365), oldest first. No network needed.
   Options: --max-age DAYS, --strict (with --stale: exit 1 if any source is stale), --verbose.
 
-Sources excluded in lychee.toml (sites that block automated requests) are skipped.
+Sources excluded in lychee.toml (sites that block automated requests, and pages parked as temporarily
+unavailable) are skipped, except the sites in STILL_CHECKED.
 """
 
 import argparse
@@ -46,6 +51,10 @@ META = re.compile(r"<meta\b[^>]*>", re.IGNORECASE)
 SLOW_HOSTS = {"github.com": 2}
 SLOW_HOST_PAUSE = 0.5
 HOST_SLOTS = {host: threading.BoundedSemaphore(limit) for host, limit in SLOW_HOSTS.items()}
+# Sites that lychee.toml excludes only because they're unreliable from GitHub-hosted runners (timeouts
+# or server errors). This script still checks them: those count as unreachable here, which doesn't fail,
+# while a missing or retired page still does.
+STILL_CHECKED = ("https://www.melconway.com/", "https://postgrespro.com/")
 
 
 def excluded_patterns():
@@ -128,6 +137,8 @@ def classify(url):
         return "unreachable", body[:120]
     if status in (401, 403, 429):
         return "blocked", f"HTTP {status} (check by hand)"
+    if status in (502, 503, 504):  # a server or gateway outage, usually temporary
+        return "unreachable", f"HTTP {status} (server error)"
     if status >= 400:
         return "broken", f"HTTP {status}"
     original_host, original_path = normalise(url)
@@ -163,7 +174,8 @@ def classify(url):
 def check_links(verbose):
     sources = rank.load_sources()
     excluded = excluded_patterns()
-    urls = [url for url in sources if not any(pattern.search(url) for pattern in excluded)]
+    urls = [url for url in sources
+            if url.startswith(STILL_CHECKED) or not any(pattern.search(url) for pattern in excluded)]
     with concurrent.futures.ThreadPoolExecutor(max_workers=16) as pool:
         results = dict(zip(urls, pool.map(classify, urls)))
     failures = 0

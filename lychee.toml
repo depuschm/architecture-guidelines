@@ -18,7 +18,10 @@ user_agent = "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Ge
 cookie_jar = ".lychee-cookies.json"
 
 # 429 = rate limited (e.g. YouTube, GitHub); the page exists.
-accept = ["200..=299", "429"]
+# 502-504 = a server or gateway outage, usually temporary, so it doesn't fail the check.
+# scripts/verify_sources.py lists these sources as unreachable, and the monthly source re-check
+# (.claude/skills/reverify-sources) follows up on them.
+accept = ["200..=299", "429", "502..=504"]
 
 exclude = [
   # Sites that answer automated requests with 403 even though the pages exist.
@@ -38,8 +41,11 @@ exclude = [
   # Answers scripted requests with HTTP 400, even for its home page (checked 2026-10-25).
   '^https://developers\.meta\.com/',
   # Loads normally, but times out from GitHub-hosted runners (checked 2026-10-25).
-  # scripts/verify_sources.py still checks it.
+  # scripts/verify_sources.py still checks it (STILL_CHECKED there).
   '^https://www\.melconway\.com/',
+  # Loads normally, but has timed out or answered HTTP 502 from GitHub-hosted runners on and off
+  # since 2026-12-06. scripts/verify_sources.py still checks it (STILL_CHECKED there).
+  '^https://postgrespro\.com/',
   # This repository's own website. It's deployed after this check runs, and the strict
   # site build (.github/workflows/site.yml) already checks its links.
   '^https://depuschm\.github\.io/architecture-guidelines/',

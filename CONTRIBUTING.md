@@ -128,9 +128,13 @@ The script stages the Markdown and generates the navigation from the indexes, so
 
 CI runs the same checks on every push and pull request, and weekly to catch link rot and retired pages. `verify_sources.py` catches pages that still answer HTTP 200 but redirect to a home, 404 or "deprecated" page, or that serve an empty page marked `noindex`, which a plain link checker misses. A titled page marked `noindex` is reported as suspect: Unity Learn, for example, marks retired courses that way.
 
+Server errors don't fail the build. A server error (HTTP 502–504) usually means a temporary outage: it passes the link check, and `verify_sources.py` lists the source as unreachable, as it does for timeouts and missing DNS records. The monthly source re-check (`.claude/skills/reverify-sources`) follows up on unreachable sources.
+
 ### Sites that block automated link checks
 
 Some sites return `403` to bots even when the page exists. They are listed in [`lychee.toml`](lychee.toml) under `exclude`. Check those links by hand, and only add a domain to the list after confirming in a browser that the page works.
+
+A site that works but keeps timing out from GitHub's runners can be excluded too. Also add it to `STILL_CHECKED` in [`scripts/verify_sources.py`](scripts/verify_sources.py), so the script still checks it: there a timeout doesn't fail the build, but a missing page does.
 
 ### Pages that move or disappear
 

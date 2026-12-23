@@ -1,21 +1,24 @@
 version: 2
+
+# The checks, the website build and the version of Zensical come from
+# https://github.com/depuschm/guidelines-tooling, which gets its own updates. Here Dependabot only moves this
+# repository to the newest version of it: the tooling/ submodule and the workflows together, in one pull request.
+multi-ecosystem-groups:
+  tooling:
+    schedule:
+      interval: weekly
+
 updates:
-  # Keeps the actions used in CI current. They're pinned to commit SHAs, and Dependabot updates
-  # the SHA together with its version comment.
+  - package-ecosystem: gitsubmodule # zizmor: ignore[dependabot-cooldown] our own code, so there's no release to distrust
+    directory: /
+    patterns: ["*"]
+    multi-ecosystem-group: tooling
   - package-ecosystem: github-actions
     directory: /
-    schedule:
-      interval: weekly
-    # Wait a week after a release before proposing it, so a compromised release is more
-    # likely to be caught and pulled first.
+    patterns: ["*"]
+    multi-ecosystem-group: tooling
+    # For actions by others, wait a week after a release before proposing it, so a compromised release is
+    # more likely to be caught and pulled first.
     cooldown:
       default-days: 7
-  # Keeps the website generator (requirements.txt) current.
-  - package-ecosystem: pip
-    directory: /
-    schedule:
-      interval: weekly
-    # Wait a week after a release before proposing it, so a compromised release is more
-    # likely to be caught and pulled first.
-    cooldown:
-      default-days: 7
+      exclude: ["depuschm/guidelines-tooling*"]

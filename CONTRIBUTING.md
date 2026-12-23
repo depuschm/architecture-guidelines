@@ -111,10 +111,12 @@ python3 scripts/check_citations.py                     # every list item has a l
 python3 scripts/rank.py check                          # scores, IDs, sort order, SOURCES.md and RULES.md
 python3 scripts/verify_sources.py                      # no broken or retired sources (needs network)
 python3 scripts/verify_sources.py --stale              # sources not verified in the last year
-lychee --config lychee.toml './**/*.md'                # links resolve (https://lychee.cli.rs/)
+lychee --config tooling/lychee.toml --config lychee.toml './**/*.md'   # links resolve (https://lychee.cli.rs/)
 claude plugin validate .                               # plugin and marketplace manifests are valid
 zizmor .                                               # workflows follow GHA-1 to GHA-4 (https://docs.zizmor.sh/)
 ```
+
+The first and third script, the shared link settings and the CI workflows are used by several guidelines repositories. They live in [guidelines-tooling](https://github.com/depuschm/guidelines-tooling), which is included here as the `tooling/` submodule. The scripts fetch it when they first need it. For lychee and the website, run `git submodule update --init` once after cloning. Don't change files in `tooling/`: change them in that repository, or change this repository's settings in [`guidelines.toml`](guidelines.toml).
 
 To preview the website, install the generator once and build or serve it:
 
@@ -134,7 +136,7 @@ Server errors don't fail the build. A server error (HTTP 502–504) usually mean
 
 Some sites return `403` to bots even when the page exists. They are listed in [`lychee.toml`](lychee.toml) under `exclude`. Check those links by hand, and only add a domain to the list after confirming in a browser that the page works.
 
-A site that works but keeps timing out from GitHub's runners can be excluded too. Also add it to `STILL_CHECKED` in [`scripts/verify_sources.py`](scripts/verify_sources.py), so the script still checks it: there a timeout doesn't fail the build, but a missing page does.
+A site that works but keeps timing out from GitHub's runners can be excluded too. Also add it to `still_checked` in [`guidelines.toml`](guidelines.toml), so `verify_sources.py` still checks it: there a timeout doesn't fail the build, but a missing page does.
 
 ### Pages that move or disappear
 

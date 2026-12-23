@@ -14,7 +14,7 @@ permissions:
 
 jobs:
   website:
-    uses: depuschm/guidelines-tooling/.github/workflows/website.yml@2d7561f8fd1abae129de82928913d29e851d6a44
+    uses: depuschm/guidelines-tooling/.github/workflows/website.yml@3dfa21cc7520ecf4d3f68f3e9188c6bfd8b9f4e4
     permissions:
       contents: read
       pages: write

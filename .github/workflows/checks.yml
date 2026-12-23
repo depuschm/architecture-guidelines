@@ -1,8 +1,7 @@
 name: Checks
 
 # The checks are shared by the guidelines repositories and live in
-# https://github.com/depuschm/guidelines-tooling. Its version here should match the tooling/ submodule;
-# Dependabot updates both.
+# https://github.com/depuschm/guidelines-tooling, which tests every change on this repository too.
 on:
   push:
   pull_request:
@@ -15,7 +14,7 @@ permissions:
 
 jobs:
   guidelines:
-    uses: depuschm/guidelines-tooling/.github/workflows/guideline-checks.yml@2d7561f8fd1abae129de82928913d29e851d6a44
+    uses: depuschm/guidelines-tooling/.github/workflows/guideline-checks.yml@main # zizmor: ignore[unpinned-uses] our own code, always the newest
     permissions:
       contents: read
       issues: write # opens an issue when the weekly check fails

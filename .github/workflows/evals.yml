@@ -21,7 +21,7 @@ permissions:
 
 jobs:
   evals:
-    uses: depuschm/guidelines-tooling/.github/workflows/skill-evals.yml@2d7561f8fd1abae129de82928913d29e851d6a44
+    uses: depuschm/guidelines-tooling/.github/workflows/skill-evals.yml@main # zizmor: ignore[unpinned-uses] our own code, always the newest
     with:
       runs: ${{ inputs.runs }}
       model: ${{ inputs.model }}

@@ -1,5 +1,5 @@
-# This repository's settings for the shared scripts in the tooling/ submodule. They're explained in
-# https://github.com/depuschm/guidelines-tooling#settings
+# This repository's settings for the shared scripts of https://github.com/depuschm/guidelines-tooling
+# (see its README.md, "Settings").
 
 guideline_dirs = ["general", "specific"]
 

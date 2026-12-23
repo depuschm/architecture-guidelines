@@ -35,7 +35,7 @@ sources.csv         Score and last-verified date of every source
 rules.csv           Registry of rule IDs, including retired ones (never reused)
 .claude-plugin/     Makes this repo installable as a Claude Code plugin and marketplace
 scripts/            Repository checks (citations, scores, IDs, source freshness) and tooling
-zensical.toml       Website configuration, built by scripts/build_site.py
+zensical.toml       The website's name, addresses and logo; scripts/build_site.py builds it
 ```
 
 ## General guidelines

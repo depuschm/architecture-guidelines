@@ -10,3 +10,11 @@ guideline_dirs = ["general", "specific"]
 still_checked = ["https://www.melconway.com/", "https://postgrespro.com/"]
 # A server or gateway outage is usually temporary, so it doesn't fail. lychee.toml accepts the same statuses.
 outage_statuses = [502, 503, 504]
+
+[ranking]
+tools_section = "How to enforce"
+tools_note = "*Checked by* lists tools from the files' \"How to enforce\" sections that check the rule automatically."
+cite_note = "Cite rules by ID in reviews, ADRs and pull requests, for example `SEC-3`."
+checklist_note = "Copy this list into a pull request, design review or project kickoff and tick what applies."
+checklist_tools_label = "Automatable"
+checklist_tools_note = "*Automatable* names tools that can check the rule in CI (see the file's \"How to enforce\" section)."

@@ -100,7 +100,7 @@ Fill in the empty scores, then run it again. Lists must be tight (no blank lines
 2. Fill in `README.md`, and set a new, unique rule prefix in its first line. Split into more files only when the README gets long (see `specific/unity/`). Give each new file with key rules its own prefix, except when you split an existing README: then keep its prefix in every new file, so that the rule IDs don't change (see `specific/godot/` and `specific/unreal/`).
 3. Add the platform to the table in the root [README.md](README.md) and in [specific/README.md](specific/README.md).
 4. Add its detection hints to the platform table in [skills/architecture-review/SKILL.md](skills/architecture-review/SKILL.md).
-5. Give it a sidebar icon for the website in `NAV_ICONS` in [scripts/build_site.py](scripts/build_site.py): the platform's logo from Simple Icons if Zensical bundles it, otherwise a Lucide icon.
+5. Give it a sidebar icon for the website in `NAV_ICONS` in [scripts/site_extras.py](scripts/site_extras.py): the platform's logo from Simple Icons if Zensical bundles it, otherwise a Lucide icon.
 
 ## 5. Checks
 
@@ -116,7 +116,7 @@ claude plugin validate .                               # plugin and marketplace 
 zizmor .                                               # workflows follow GHA-1 to GHA-4 (https://docs.zizmor.sh/)
 ```
 
-The first and third script, the shared link settings and the CI workflows are used by several guidelines repositories. They live in [guidelines-tooling](https://github.com/depuschm/guidelines-tooling). The scripts download its newest version into `tooling/`, which git ignores, and update it before each use. For lychee and the website, do that yourself first with `python3 scripts/shared.py`. To change something shared, change it in that repository. This repository's own settings are in [`guidelines.toml`](guidelines.toml).
+`check_citations.py`, `rank.py`, `verify_sources.py`, `build_site.py`, the shared settings of the link check and the website, and the CI workflows are used by several guidelines repositories. They live in [guidelines-tooling](https://github.com/depuschm/guidelines-tooling). The scripts download its newest version into `tooling/`, which git ignores, and update it before each use. For lychee and before `pip install`, do that yourself with `python3 scripts/shared.py`. To change something shared, change it in that repository. This repository's own settings are in [`guidelines.toml`](guidelines.toml). The website's icons are in [scripts/site_extras.py](scripts/site_extras.py), and its name and logo in [`zensical.toml`](zensical.toml).
 
 To preview the website, install the generator once and build or serve it:
 

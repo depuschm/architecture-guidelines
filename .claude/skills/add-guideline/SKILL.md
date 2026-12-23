@@ -28,6 +28,7 @@ For each URL you add:
 2. Confirm the page actually supports the statement you attach to it. Quote it to yourself before writing the rule.
 3. If the URL permanently redirects, use the final, canonical URL.
 4. Link to the most specific page, not a site's home page.
+5. If the site refuses scripts (HTTP 403 or a bot check), make sure that the page exists as [CONTRIBUTING.md](../../../CONTRIBUTING.md#sites-that-block-automated-link-checks) describes, and add it to `exclude` in `lychee.toml` in the same commit, with the date and the reason: the whole site only if it refuses scripts on every page, otherwise just that address. Without the entry, the link check on `main` fails. Never exclude a page that is gone (HTTP 404); look for its new address.
 
 Never add a URL from memory without fetching it.
 

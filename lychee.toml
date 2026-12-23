@@ -1,18 +1,6 @@
-# Link checker configuration for lychee: https://lychee.cli.rs/
-# Run locally: lychee --config lychee.toml './**/*.md'
-
-max_concurrency = 8
-max_retries = 3
-retry_wait_time = 5
-timeout = 30
-
-# Cache successful results for two days (CI restores .lycheecache between runs), so each
-# run only re-checks links that are new, due, or failed last time. Failures aren't cached.
-cache = true
-max_cache_age = "2d"
-cache_exclude_status = "400.."
-
-user_agent = "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0 Safari/537.36"
+# This repository's settings of the link checker lychee (https://lychee.cli.rs/), on top of the shared
+# tooling/lychee.toml. The lists below add to the shared ones, and any other setting here wins.
+# Run locally: lychee --config tooling/lychee.toml --config lychee.toml './**/*.md'
 
 # developer.android.com redirects through a sign-in check that only completes with cookies.
 cookie_jar = ".lychee-cookies.json"
@@ -41,10 +29,10 @@ exclude = [
   # Answers scripted requests with HTTP 400, even for its home page (checked 2026-10-25).
   '^https://developers\.meta\.com/',
   # Loads normally, but times out from GitHub-hosted runners (checked 2026-10-25).
-  # scripts/verify_sources.py still checks it (STILL_CHECKED there).
+  # scripts/verify_sources.py still checks it (still_checked in guidelines.toml).
   '^https://www\.melconway\.com/',
   # Loads normally, but has timed out or answered HTTP 502 from GitHub-hosted runners on and off
-  # since 2026-12-06. scripts/verify_sources.py still checks it (STILL_CHECKED there).
+  # since 2026-12-06. scripts/verify_sources.py still checks it (still_checked in guidelines.toml).
   '^https://postgrespro\.com/',
   # This repository's own website. It's deployed after this check runs, and the strict
   # site build (.github/workflows/site.yml) already checks its links.
@@ -67,19 +55,4 @@ exclude = [
   # It's back when https://www.patterns.dev/ loads again.
   '^https://www\.patterns\.dev/$',
   '^https://www\.patterns\.dev/vue/$',
-  # Template placeholders.
-  '^https://example\.com/',
 ]
-
-exclude_path = [
-  '(^|/)specific/_template/',
-  # The generated website (scripts/build_site.py), when built locally.
-  '(^|/)build/',
-]
-
-# Host settings go last: in TOML, every key after a [table] header belongs to that table.
-
-# github.com answers bursts of requests with HTTP 503, so go slowly there.
-[hosts."github.com"]
-concurrency = 2
-request_interval = "500ms"

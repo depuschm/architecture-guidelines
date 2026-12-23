@@ -20,3 +20,4 @@ Follow [CONTRIBUTING.md](CONTRIBUTING.md). The rules that matter most:
 4. **Score every new entry** following [RANKING.md](RANKING.md): sources in `sources.csv`, rules inline. Then run `python3 scripts/rank.py fix`, which assigns rule IDs. Never edit or reuse rule IDs by hand.
 5. Run `python3 scripts/check_citations.py` and `python3 scripts/rank.py check` after editing guideline files.
 6. When adding a platform folder, update the indexes in `README.md` and `specific/README.md` and the detection table in `skills/architecture-review/SKILL.md`.
+7. **Don't edit files in `tooling/`.** It's a submodule shared with other guidelines repositories. Change them in [guidelines-tooling](https://github.com/depuschm/guidelines-tooling), or change this repository's settings in `guidelines.toml`.

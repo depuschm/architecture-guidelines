@@ -175,7 +175,7 @@ Read [CONTRIBUTING.md](CONTRIBUTING.md). The short version:
 | Link check and retired-page detection | Every push and pull request, and weekly | [`checks.yml`](.github/workflows/checks.yml) |
 | Sources not verified for a year fail the weekly run, and a failed weekly run opens (or updates) an issue | Weekly | [`checks.yml`](.github/workflows/checks.yml) |
 | Website build in strict mode (broken links fail it), deployed to GitHub Pages | Pull requests build it, pushes to `main` deploy it | [`site.yml`](.github/workflows/site.yml) |
-| Update pull requests for GitHub Actions and the site generator | Weekly | [`dependabot.yml`](.github/dependabot.yml) |
+| Updates of the GitHub Actions and the site generator, tested on this repository before they apply | Weekly | [guidelines-tooling](https://github.com/depuschm/guidelines-tooling), which holds the steps of these workflows |
 | Skill evals against real models | When started by hand (needs an `ANTHROPIC_API_KEY` secret) | [`evals.yml`](.github/workflows/evals.yml) |
 
 Issue templates cover suggesting a source, disputing a score, reporting an outdated source and requesting a platform. The decisions behind how this repository works are recorded in [docs/decisions](docs/decisions/README.md).

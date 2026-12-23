@@ -116,11 +116,12 @@ claude plugin validate .                               # plugin and marketplace 
 zizmor .                                               # workflows follow GHA-1 to GHA-4 (https://docs.zizmor.sh/)
 ```
 
-The first and third script, the shared link settings and the CI workflows are used by several guidelines repositories. They live in [guidelines-tooling](https://github.com/depuschm/guidelines-tooling), which is included here as the `tooling/` submodule. The scripts fetch it when they first need it. For lychee and the website, run `git submodule update --init` once after cloning. Don't change files in `tooling/`: change them in that repository, or change this repository's settings in [`guidelines.toml`](guidelines.toml).
+The first and third script, the shared link settings and the CI workflows are used by several guidelines repositories. They live in [guidelines-tooling](https://github.com/depuschm/guidelines-tooling). The scripts download its newest version into `tooling/`, which git ignores, and update it before each use. For lychee and the website, do that yourself first with `python3 scripts/shared.py`. To change something shared, change it in that repository. This repository's own settings are in [`guidelines.toml`](guidelines.toml).
 
 To preview the website, install the generator once and build or serve it:
 
 ```bash
+python3 scripts/shared.py                # downloads the shared settings into tooling/
 pip install -r requirements.txt
 python3 scripts/build_site.py            # builds build/site/ in strict mode, like CI
 python3 scripts/build_site.py --serve    # live preview at http://localhost:8000

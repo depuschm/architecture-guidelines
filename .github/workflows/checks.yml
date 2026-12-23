@@ -15,7 +15,7 @@ permissions:
 
 jobs:
   guidelines:
-    uses: depuschm/guidelines-tooling/.github/workflows/guideline-checks.yml@1483f2dd353ed47a42676b08a53fa994fd7ec82d
+    uses: depuschm/guidelines-tooling/.github/workflows/guideline-checks.yml@2d7561f8fd1abae129de82928913d29e851d6a44
     permissions:
       contents: read
       issues: write # opens an issue when the weekly check fails

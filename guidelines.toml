@@ -8,8 +8,6 @@ guideline_dirs = ["general", "specific"]
 # or server errors). verify_sources.py still checks them: those count as unreachable there, which doesn't
 # fail, while a missing or retired page still does.
 still_checked = ["https://www.melconway.com/", "https://postgrespro.com/"]
-# A server or gateway outage is usually temporary, so it doesn't fail. lychee.toml accepts the same statuses.
-outage_statuses = [502, 503, 504]
 
 [ranking]
 tools_section = "How to enforce"

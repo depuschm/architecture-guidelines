@@ -9,10 +9,15 @@ multi-ecosystem-groups:
       interval: weekly
 
 updates:
-  - package-ecosystem: gitsubmodule # zizmor: ignore[dependabot-cooldown] our own code, so there's no release to distrust
+  # Dependabot waits a few days before it proposes a new version, unless the source is excluded from that.
+  # The tooling is our own code, so there's nothing to wait for.
+  - package-ecosystem: gitsubmodule
     directory: /
     patterns: ["*"]
     multi-ecosystem-group: tooling
+    cooldown:
+      default-days: 7
+      exclude: ["tooling"]
   - package-ecosystem: github-actions
     directory: /
     patterns: ["*"]
